@@ -1,0 +1,1201 @@
+Candidate_ID,Skills,Education,Experience_Years,Preferred_Industry,Programming_Level,Job_Role
+1,"Power BI, Excel",,three,,Basic,Business Analyst
+2,"C++, Algorithms, Data Structures",BSc,three,,Basic,Software Engineer
+3,"SEO, Content Writing, Google Analytics",MSc,three,Marketing,Basic,Digital Marketer
+4,"Java, SQL, Spring Boot",BA,five,Marketing,Basic,Backend Developer
+5,"Recruitment, Excel",BA,five,Marketing,Advanced,HR Analyst
+6,"Java, SQL, Microservices, Spring Boot",MBA,three,Marketing,Intermediate,Backend Developer
+7,"Networking, Linux",,five,IT,Advanced,Cloud Engineer
+8,"CSS, HTML, React, JavaScript",BSc,three,Finance,Basic,Frontend Developer
+9,"Networking, AWS, Cloud Security",MBA,five,HR,Advanced,Cloud Engineer
+10,"Recruitment, Excel",MBA,five,,Intermediate,HR Analyst
+11,"Linux, Networking",BSc,7,Finance,Advanced,Cloud Engineer
+12,"React, JavaScript, HTML, CSS",BA,,IT,Advanced,Frontend Developer
+13,"Power BI, Business Analysis, SQL, Excel",BSc,,Marketing,Advanced,Business Analyst
+14,"HTML, JavaScript, CSS, React",BA,five,,Basic,Frontend Developer
+15,"Data Structures, C++, Algorithms",BTech,five,,Basic,Software Engineer
+16,"Business Analysis, Excel, Power BI, SQL",BTech,,Marketing,Advanced,Business Analyst
+17,"C++, Algorithms, Data Structures",BA,five,HR,Basic,Software Engineer
+18,"Java, Spring Boot",BSc,three,IT,Advanced,Backend Developer
+19,"Python, Deep Learning, Machine Learning",MBA,three,Finance,Advanced,Data Scientist
+20,"React, HTML, CSS, JavaScript",MBA,3,Marketing,Intermediate,Frontend Developer
+21,"Test Cases, Manual Testing, Selenium",BSc,,Finance,Basic,QA Engineer
+22,"SQL, Java, Spring Boot, Microservices",BSc,,HR,Advanced,Backend Developer
+23,"Excel, Business Analysis",MBA,three,Finance,Intermediate,Business Analyst
+24,"SQL, Python, Machine Learning",,,,Advanced,Data Scientist
+25,"Excel, Recruitment",BA,3,IT,Advanced,HR Analyst
+26,"AWS, Networking",BA,three,IT,Basic,Cloud Engineer
+27,"Excel, Power BI, Business Analysis, SQL",BSc,three,,Basic,Business Analyst
+28,"Selenium, Manual Testing, Test Cases",,five,Marketing,Intermediate,QA Engineer
+29,"AWS, Linux",BTech,9,,Intermediate,Cloud Engineer
+30,"HTML, React, CSS",BA,three,Marketing,Advanced,Frontend Developer
+31,"Google Analytics, Content Writing",BTech,10,Marketing,Basic,Digital Marketer
+32,"SQL, Business Analysis, Power BI, Excel",MSc,three,,Intermediate,Business Analyst
+33,,MSc,five,Finance,Advanced,ML Engineer
+34,"Deep Learning, NLP",,6,Finance,Advanced,ML Engineer
+35,"Deep Learning, Machine Learning, SQL, Python",BSc,five,Marketing,Basic,Data Scientist
+36,"Java, Spring Boot, Microservices, SQL",BTech,three,HR,Basic,Backend Developer
+37,"JavaScript, CSS, HTML, React",BSc,2,HR,Basic,Frontend Developer
+38,"Microservices, Spring Boot, Java",MBA,3,Marketing,Intermediate,Backend Developer
+39,"Power BI, Business Analysis, SQL",BSc,five,Marketing,Basic,Business Analyst
+40,"C++, Algorithms, Data Structures",BA,five,IT,Intermediate,Software Engineer
+41,"Data Structures, C++",BA,6,Finance,Intermediate,Software Engineer
+42,"Test Cases, Selenium",BSc,five,Marketing,Advanced,QA Engineer
+43,"Deep Learning, TensorFlow, NLP, Python",,three,HR,Advanced,ML Engineer
+44,"JavaScript, CSS, HTML, React",BA,three,,Advanced,Frontend Developer
+45,"Cloud Security, Linux, AWS",,,Finance,Advanced,Cloud Engineer
+46,"Power BI, Excel, Business Analysis",BTech,five,Finance,Basic,Business Analyst
+47,"SQL, Python, Machine Learning",MBA,three,HR,Intermediate,Data Scientist
+48,"Java, SQL",,three,,Intermediate,Backend Developer
+49,"Python, SQL, Deep Learning",MBA,five,,Advanced,Data Scientist
+50,"Google Analytics, Content Writing, SEO",BTech,,Marketing,Advanced,Digital Marketer
+51,"Recruitment, HR Analytics",MSc,five,Marketing,Advanced,HR Analyst
+52,"SQL, Excel",BSc,three,HR,Intermediate,Business Analyst
+53,"Cloud Security, Linux, AWS, Networking",BA,,IT,Advanced,Cloud Engineer
+54,"Manual Testing, Selenium, Test Cases",,,,Advanced,QA Engineer
+55,"Spring Boot, SQL, Microservices",,7,HR,Advanced,Backend Developer
+56,"CSS, JavaScript, HTML",MBA,6,Finance,Intermediate,Frontend Developer
+57,"JavaScript, CSS",MSc,three,HR,Intermediate,Frontend Developer
+58,"Manual Testing, Selenium, Test Cases",MSc,8,Finance,Advanced,QA Engineer
+59,"Excel, Business Analysis, Power BI, SQL",MBA,three,IT,Advanced,Business Analyst
+60,"Microservices, Spring Boot, Java",BTech,9,Marketing,Basic,Backend Developer
+61,"Data Structures, Algorithms",,three,Finance,Basic,Software Engineer
+62,"Python, NLP, Deep Learning, TensorFlow",BSc,,,Advanced,ML Engineer
+63,"Cloud Security, Linux",,,HR,Advanced,Cloud Engineer
+64,"CSS, JavaScript, React",,,,Intermediate,Frontend Developer
+65,"AWS, Linux",BA,three,,Advanced,Cloud Engineer
+66,"Manual Testing, Selenium, Test Cases",MSc,,Marketing,Intermediate,QA Engineer
+67,"Algorithms, C++, Data Structures",MBA,three,,Basic,Software Engineer
+68,"Recruitment, Excel, HR Analytics",BTech,three,Marketing,Advanced,HR Analyst
+69,"Data Structures, Algorithms, C++",MBA,five,Marketing,Intermediate,Software Engineer
+70,"Python, NLP",BA,five,Finance,Basic,ML Engineer
+71,"SQL, Spring Boot, Microservices, Java",BTech,five,Marketing,Basic,Backend Developer
+72,"Content Writing, SEO",BTech,five,HR,Basic,Digital Marketer
+73,"SQL, Deep Learning, Machine Learning, Statistics",MBA,2,IT,Basic,Data Scientist
+74,"Manual Testing, Test Cases, Selenium",BTech,five,IT,Advanced,QA Engineer
+75,"Test Cases, Selenium",BA,,HR,Intermediate,QA Engineer
+76,"Algorithms, C++",BSc,three,Finance,Basic,Software Engineer
+77,"HTML, React, JavaScript, CSS",BTech,,Marketing,Advanced,Frontend Developer
+78,"Deep Learning, Python, NLP, TensorFlow",BA,three,Finance,Advanced,ML Engineer
+79,"CSS, HTML, JavaScript",BA,five,Marketing,Intermediate,Frontend Developer
+80,"Power BI, Business Analysis, SQL",BA,,IT,Intermediate,Business Analyst
+81,"Networking, AWS, Cloud Security, Linux",,10,Marketing,Advanced,Cloud Engineer
+82,"SQL, Deep Learning, Machine Learning",MBA,,IT,Intermediate,Data Scientist
+83,"Networking, Linux, AWS",MBA,five,Marketing,Advanced,Cloud Engineer
+84,"Selenium, Manual Testing",MBA,five,,Basic,QA Engineer
+85,"Content Writing, SEO, Google Analytics",MBA,five,HR,Basic,Digital Marketer
+86,,,7,,Basic,Backend Developer
+87,"HTML, JavaScript, CSS",BSc,three,HR,Basic,Frontend Developer
+88,"JavaScript, React, CSS",BTech,,HR,Advanced,Frontend Developer
+89,"CSS, JavaScript, HTML",MBA,five,Marketing,Advanced,Frontend Developer
+90,"NLP, Deep Learning",MBA,,,Intermediate,ML Engineer
+91,"Cloud Security, Linux, Networking",BTech,three,HR,Basic,Cloud Engineer
+92,"Cloud Security, Networking, Linux, AWS",BSc,three,Finance,Advanced,Cloud Engineer
+93,,BTech,,HR,Advanced,Software Engineer
+94,"React, CSS",MSc,,,Intermediate,Frontend Developer
+95,"Cloud Security, Networking, AWS, Linux",,five,IT,Intermediate,Cloud Engineer
+96,"Excel, SQL, Business Analysis, Power BI",BSc,0,Marketing,Intermediate,Business Analyst
+97,"Linux, AWS, Cloud Security",BSc,three,,Intermediate,Cloud Engineer
+98,"Data Structures, C++",MBA,,Marketing,Advanced,Software Engineer
+99,"Statistics, Machine Learning, Python, SQL, Deep Learning",MBA,five,Marketing,Intermediate,Data Scientist
+100,"Deep Learning, TensorFlow",MSc,three,,Intermediate,ML Engineer
+101,"Deep Learning, TensorFlow",,0,HR,Intermediate,ML Engineer
+102,"Microservices, Java, SQL, Spring Boot",,three,IT,Intermediate,Backend Developer
+103,"HR Analytics, Recruitment",MSc,2,HR,Basic,HR Analyst
+104,"Microservices, SQL",MSc,five,HR,Intermediate,Backend Developer
+105,"Cloud Security, AWS",,three,HR,Advanced,Cloud Engineer
+106,"Cloud Security, AWS",,4,Marketing,Advanced,Cloud Engineer
+107,"Manual Testing, Test Cases, Selenium",BTech,five,IT,Advanced,QA Engineer
+108,"HR Analytics, Recruitment, Excel",MSc,2,HR,Basic,HR Analyst
+109,"SQL, Business Analysis",,five,,Intermediate,Business Analyst
+110,"Data Structures, C++",MSc,,IT,Advanced,Software Engineer
+111,"Cloud Security, Linux",,five,Marketing,Advanced,Cloud Engineer
+112,"Cloud Security, Linux",MBA,3,IT,Advanced,Cloud Engineer
+113,"Java, SQL, Spring Boot, Microservices",BA,three,Finance,Advanced,Backend Developer
+114,"Microservices, Java",BTech,9,Finance,Advanced,Backend Developer
+115,,BTech,three,,Intermediate,ML Engineer
+116,"Statistics, Python, SQL",MBA,6,HR,Intermediate,Data Scientist
+117,"Content Writing, SEO",,9,,Intermediate,Digital Marketer
+118,"Excel, Recruitment",MBA,,HR,Basic,HR Analyst
+119,"SQL, Excel, Power BI",BA,five,,Intermediate,Business Analyst
+120,"Excel, HR Analytics, Recruitment",MBA,,Marketing,Intermediate,HR Analyst
+121,"Test Cases, Manual Testing, Selenium",MSc,five,Finance,Advanced,QA Engineer
+122,"Excel, HR Analytics",,,Marketing,Basic,HR Analyst
+123,"Google Analytics, Content Writing",,10,HR,Advanced,Digital Marketer
+124,"Deep Learning, Statistics, Machine Learning, Python",MBA,three,Finance,Basic,Data Scientist
+125,"Networking, AWS, Linux, Cloud Security",,6,Marketing,Basic,Cloud Engineer
+126,"JavaScript, CSS, React",BA,three,HR,Basic,Frontend Developer
+127,"HTML, React, JavaScript, CSS",MSc,,Marketing,Advanced,Frontend Developer
+128,"AWS, Cloud Security, Networking, Linux",MSc,9,HR,Advanced,Cloud Engineer
+129,"Test Cases, Selenium, Manual Testing",BSc,three,Marketing,Intermediate,QA Engineer
+130,"Business Analysis, Power BI, SQL",BA,three,IT,Basic,Business Analyst
+131,"Spring Boot, Java, SQL",MBA,five,HR,Basic,Backend Developer
+132,"CSS, JavaScript, React",BSc,,HR,Basic,Frontend Developer
+133,"Recruitment, HR Analytics",MBA,,Marketing,Basic,HR Analyst
+134,"Selenium, Manual Testing",MSc,,IT,Intermediate,QA Engineer
+135,"Business Analysis, Power BI",MSc,6,Marketing,Basic,Business Analyst
+136,"AWS, Networking",BTech,10,Marketing,Intermediate,Cloud Engineer
+137,"HTML, React",BTech,three,IT,Basic,Frontend Developer
+138,"HR Analytics, Recruitment, Excel",BSc,five,HR,Intermediate,HR Analyst
+139,"Python, TensorFlow, Deep Learning",BSc,,Marketing,Intermediate,ML Engineer
+140,"Excel, Power BI, SQL, Business Analysis",BA,9,Finance,Intermediate,Business Analyst
+141,"Algorithms, C++, Data Structures",MSc,7,IT,Advanced,Software Engineer
+142,"CSS, JavaScript",BA,,Finance,Intermediate,Frontend Developer
+143,"Cloud Security, Linux, Networking",,10,Marketing,Basic,Cloud Engineer
+144,"Cloud Security, Linux",BA,three,Finance,Intermediate,Cloud Engineer
+145,"Deep Learning, Python, NLP, TensorFlow",MSc,,Finance,Advanced,ML Engineer
+146,,MSc,five,Finance,Basic,Digital Marketer
+147,"Linux, AWS, Networking",BSc,2,,Advanced,Cloud Engineer
+148,"Google Analytics, Content Writing",BTech,three,Finance,Basic,Digital Marketer
+149,"Algorithms, Data Structures",,,Finance,Intermediate,Software Engineer
+150,"Algorithms, Data Structures, C++",MBA,three,Finance,Intermediate,Software Engineer
+151,"Data Structures, Algorithms, C++",BTech,,,Basic,Software Engineer
+152,"Deep Learning, TensorFlow",BA,8,IT,Intermediate,ML Engineer
+153,"Power BI, SQL",BSc,three,Finance,Intermediate,Business Analyst
+154,"Cloud Security, AWS",BSc,five,Marketing,Basic,Cloud Engineer
+155,"Python, Statistics, Deep Learning, SQL",MBA,five,Finance,Advanced,Data Scientist
+156,"HR Analytics, Excel, Recruitment",BTech,five,,Advanced,HR Analyst
+157,,MBA,4,,Intermediate,Software Engineer
+158,"Business Analysis, Power BI",BA,8,Finance,Advanced,Business Analyst
+159,"React, HTML, CSS",,,IT,Advanced,Frontend Developer
+160,"AWS, Linux",MSc,7,Marketing,Advanced,Cloud Engineer
+161,"Python, Statistics, Deep Learning, SQL",MSc,five,,Intermediate,Data Scientist
+162,"React, JavaScript, CSS, HTML",MBA,2,IT,Intermediate,Frontend Developer
+163,"Spring Boot, Java",BA,five,HR,Intermediate,Backend Developer
+164,"Statistics, Deep Learning, Python",MSc,five,HR,Intermediate,Data Scientist
+165,"Recruitment, Excel, HR Analytics",BA,five,Marketing,Basic,HR Analyst
+166,"Selenium, Manual Testing",BSc,five,Marketing,Advanced,QA Engineer
+167,"Deep Learning, NLP, TensorFlow",BSc,,Marketing,Advanced,ML Engineer
+168,"Test Cases, Manual Testing, Selenium",,,Finance,Basic,QA Engineer
+169,"React, HTML, JavaScript, CSS",BA,five,IT,Advanced,Frontend Developer
+170,"React, CSS, JavaScript, HTML",MBA,three,Marketing,Advanced,Frontend Developer
+171,"Python, Deep Learning",BA,,IT,Intermediate,ML Engineer
+172,"Deep Learning, Python, TensorFlow, NLP",BSc,3,HR,Basic,ML Engineer
+173,"HR Analytics, Recruitment",BA,five,,Intermediate,HR Analyst
+174,"TensorFlow, Deep Learning",BTech,three,Finance,Basic,ML Engineer
+175,"Recruitment, HR Analytics",BSc,three,IT,Intermediate,HR Analyst
+176,"Test Cases, Selenium, Manual Testing",MSc,9,IT,Intermediate,QA Engineer
+177,"Excel, HR Analytics, Recruitment",BA,6,Finance,Intermediate,HR Analyst
+178,"JavaScript, React",BA,five,Marketing,Basic,Frontend Developer
+179,"NLP, Python",BSc,five,,Advanced,ML Engineer
+180,,,0,,Intermediate,Frontend Developer
+181,"SQL, Microservices, Java, Spring Boot",MSc,five,HR,Basic,Backend Developer
+182,"Selenium, Manual Testing, Test Cases",MBA,,Finance,Intermediate,QA Engineer
+183,"Data Structures, Algorithms",MSc,,,Advanced,Software Engineer
+184,"SQL, Business Analysis, Excel",BSc,,IT,Intermediate,Business Analyst
+185,"Manual Testing, Test Cases, Selenium",BTech,five,HR,Advanced,QA Engineer
+186,"Recruitment, HR Analytics, Excel",BTech,,Finance,Advanced,HR Analyst
+187,"AWS, Linux",BSc,,IT,Intermediate,Cloud Engineer
+188,"JavaScript, CSS, React",BA,,Finance,Intermediate,Frontend Developer
+189,"SEO, Content Writing, Google Analytics",BA,five,,Basic,Digital Marketer
+190,"React, CSS",BTech,five,,Advanced,Frontend Developer
+191,"Manual Testing, Test Cases",BA,five,HR,Basic,QA Engineer
+192,"Data Structures, Algorithms",,,Marketing,Advanced,Software Engineer
+193,"Cloud Security, Networking, Linux, AWS",BSc,five,HR,Advanced,Cloud Engineer
+194,"Python, NLP, TensorFlow, Deep Learning",BA,three,HR,Basic,ML Engineer
+195,"SEO, Google Analytics, Content Writing",MBA,9,Marketing,Intermediate,Digital Marketer
+196,"CSS, React, JavaScript",BA,three,Marketing,Advanced,Frontend Developer
+197,"Recruitment, Excel, HR Analytics",,five,Marketing,Advanced,HR Analyst
+198,"Excel, Recruitment",MSc,five,Marketing,Advanced,HR Analyst
+199,"SQL, Spring Boot, Microservices, Java",BA,five,,Intermediate,Backend Developer
+200,"Manual Testing, Selenium, Test Cases",MBA,4,Marketing,Advanced,QA Engineer
+201,"Excel, Recruitment",BA,five,,Basic,HR Analyst
+202,"Spring Boot, Microservices",MSc,3,HR,Basic,Backend Developer
+203,"CSS, React",BTech,,Marketing,Intermediate,Frontend Developer
+204,"Python, Deep Learning, NLP, TensorFlow",BTech,,IT,Intermediate,ML Engineer
+205,"HR Analytics, Recruitment",BA,0,IT,Intermediate,HR Analyst
+206,"Deep Learning, Python, TensorFlow",MSc,three,Finance,Advanced,ML Engineer
+207,"HR Analytics, Excel, Recruitment",BTech,five,Finance,Advanced,HR Analyst
+208,"Test Cases, Selenium, Manual Testing",BTech,6,HR,Intermediate,QA Engineer
+209,"Microservices, Spring Boot",MSc,,Marketing,Advanced,Backend Developer
+210,"Data Structures, Algorithms",MBA,3,Marketing,Basic,Software Engineer
+211,"Test Cases, Manual Testing, Selenium",BTech,three,HR,Basic,QA Engineer
+212,"Recruitment, HR Analytics, Excel",BA,3,Marketing,Basic,HR Analyst
+213,"C++, Algorithms",BA,three,HR,Basic,Software Engineer
+214,"SQL, Java, Spring Boot, Microservices",MBA,three,,Basic,Backend Developer
+215,"Google Analytics, Content Writing, SEO",,five,Finance,Advanced,Digital Marketer
+216,"Business Analysis, SQL",BSc,1,HR,Basic,Business Analyst
+217,"TensorFlow, Python, Deep Learning",MBA,,HR,Basic,ML Engineer
+218,"Google Analytics, Content Writing",MBA,three,,Basic,Digital Marketer
+219,"Java, Spring Boot",BTech,,Finance,Intermediate,Backend Developer
+220,"Networking, AWS",MBA,1,,Basic,Cloud Engineer
+221,"Java, SQL",,9,IT,Basic,Backend Developer
+222,"SQL, Machine Learning, Statistics, Python, Deep Learning",,five,,Intermediate,Data Scientist
+223,"C++, Data Structures, Algorithms",MSc,three,IT,Advanced,Software Engineer
+224,,MSc,,HR,Advanced,Software Engineer
+225,"Cloud Security, Linux, AWS, Networking",MBA,three,Finance,Basic,Cloud Engineer
+226,"TensorFlow, Deep Learning, Python, NLP",MSc,three,Finance,Intermediate,ML Engineer
+227,"Power BI, Excel, Business Analysis",BA,five,,Basic,Business Analyst
+228,"SQL, Business Analysis",BSc,five,Finance,Basic,Business Analyst
+229,"Business Analysis, Excel, Power BI, SQL",MBA,five,HR,Advanced,Business Analyst
+230,"Networking, Linux, Cloud Security",,7,HR,Intermediate,Cloud Engineer
+231,"Microservices, Spring Boot, Java",BSc,three,Marketing,Advanced,Backend Developer
+232,"Data Structures, C++, Algorithms",BTech,three,HR,Advanced,Software Engineer
+233,"Cloud Security, Networking, Linux",MSc,three,Finance,Basic,Cloud Engineer
+234,"SEO, Google Analytics, Content Writing",MBA,1,Finance,Advanced,Digital Marketer
+235,"Spring Boot, Java",BA,,,Intermediate,Backend Developer
+236,"Excel, Recruitment",MSc,0,,Intermediate,HR Analyst
+237,"Machine Learning, Python, SQL, Statistics, Deep Learning",MSc,five,HR,Basic,Data Scientist
+238,"Cloud Security, Networking, AWS",BSc,five,IT,Basic,Cloud Engineer
+239,"Selenium, Test Cases, Manual Testing",BSc,10,HR,Intermediate,QA Engineer
+240,"AWS, Networking, Cloud Security, Linux",BSc,,Marketing,Advanced,Cloud Engineer
+241,"C++, Data Structures",,three,HR,Basic,Software Engineer
+242,"TensorFlow, NLP",,five,Finance,Advanced,ML Engineer
+243,"Power BI, Excel, Business Analysis, SQL",BA,3,,Intermediate,Business Analyst
+244,"Networking, Linux",MBA,three,HR,Basic,Cloud Engineer
+245,"C++, Data Structures, Algorithms",MBA,1,Finance,Advanced,Software Engineer
+246,"Selenium, Manual Testing, Test Cases",MSc,five,IT,Basic,QA Engineer
+247,"Business Analysis, SQL",BSc,,Marketing,Advanced,Business Analyst
+248,"Power BI, SQL, Excel, Business Analysis",,,,Basic,Business Analyst
+249,"Algorithms, Data Structures",MSc,three,HR,Basic,Software Engineer
+250,"Business Analysis, SQL",BSc,five,Marketing,Intermediate,Business Analyst
+251,"SQL, Microservices, Java, Spring Boot",MBA,three,Marketing,Advanced,Backend Developer
+252,"Selenium, Test Cases, Manual Testing",BA,three,Finance,Intermediate,QA Engineer
+253,"Cloud Security, Linux",BTech,,Marketing,Intermediate,Cloud Engineer
+254,"NLP, Python, Deep Learning",BA,three,IT,Advanced,ML Engineer
+255,"Recruitment, HR Analytics",BTech,,Marketing,Basic,HR Analyst
+256,"TensorFlow, NLP, Deep Learning, Python",MBA,,,Intermediate,ML Engineer
+257,"Google Analytics, SEO, Content Writing",BTech,8,Marketing,Basic,Digital Marketer
+258,"Algorithms, Data Structures",BSc,,Marketing,Basic,Software Engineer
+259,"Content Writing, Google Analytics",BA,,,Basic,Digital Marketer
+260,"Cloud Security, AWS",BSc,,IT,Advanced,Cloud Engineer
+261,"JavaScript, CSS, React",BSc,,HR,Advanced,Frontend Developer
+262,"Excel, Recruitment, HR Analytics",,1,IT,Advanced,HR Analyst
+263,"CSS, JavaScript, HTML, React",BTech,,HR,Advanced,Frontend Developer
+264,"React, CSS",MBA,three,HR,Basic,Frontend Developer
+265,"Microservices, SQL",BA,1,Finance,Intermediate,Backend Developer
+266,"Cloud Security, AWS",,,Marketing,Advanced,Cloud Engineer
+267,"Test Cases, Manual Testing, Selenium",,,Marketing,Advanced,QA Engineer
+268,"Algorithms, C++",BSc,5,Finance,Intermediate,Software Engineer
+269,"React, CSS, HTML, JavaScript",BA,three,Finance,Advanced,Frontend Developer
+270,"JavaScript, HTML, React",MSc,,IT,Intermediate,Frontend Developer
+271,"React, JavaScript",MBA,,HR,Advanced,Frontend Developer
+272,,BTech,five,,Intermediate,HR Analyst
+273,"React, JavaScript, HTML",BA,9,Marketing,Advanced,Frontend Developer
+274,"Deep Learning, Machine Learning, SQL, Python, Statistics",MSc,4,IT,Intermediate,Data Scientist
+275,"SQL, Power BI",BA,five,HR,Basic,Business Analyst
+276,"C++, Algorithms",BA,five,,Basic,Software Engineer
+277,"Networking, Linux, Cloud Security, AWS",MSc,,Finance,Advanced,Cloud Engineer
+278,"CSS, JavaScript",,three,HR,Intermediate,Frontend Developer
+279,"JavaScript, React, CSS, HTML",BSc,7,HR,Advanced,Frontend Developer
+280,"NLP, TensorFlow, Deep Learning, Python",,9,IT,Advanced,ML Engineer
+281,"Excel, Recruitment, HR Analytics",MSc,three,Marketing,Intermediate,HR Analyst
+282,,,5,HR,Basic,Digital Marketer
+283,"Business Analysis, SQL",,,Finance,Advanced,Business Analyst
+284,"NLP, Python",MSc,five,Finance,Basic,ML Engineer
+285,"Test Cases, Manual Testing, Selenium",BSc,10,Finance,Intermediate,QA Engineer
+286,,,,Marketing,Basic,Business Analyst
+287,"Selenium, Manual Testing",BSc,,IT,Intermediate,QA Engineer
+288,"Linux, Cloud Security, AWS",BA,three,IT,Advanced,Cloud Engineer
+289,"JavaScript, React, HTML",BA,three,HR,Basic,Frontend Developer
+290,"SQL, Excel",MBA,,Marketing,Basic,Business Analyst
+291,"Java, SQL, Spring Boot",BA,five,,Basic,Backend Developer
+292,"Test Cases, Manual Testing, Selenium",MBA,,,Basic,QA Engineer
+293,"Content Writing, Google Analytics",BA,,HR,Intermediate,Digital Marketer
+294,,BTech,0,IT,Basic,Digital Marketer
+295,"Test Cases, Selenium, Manual Testing",BA,6,,Basic,QA Engineer
+296,"NLP, Python",BTech,three,,Intermediate,ML Engineer
+297,"Selenium, Test Cases",MBA,3,IT,Intermediate,QA Engineer
+298,"Data Structures, C++",,1,IT,Basic,Software Engineer
+299,"HR Analytics, Recruitment, Excel",MSc,three,IT,Basic,HR Analyst
+300,"Networking, Cloud Security, AWS",BA,4,Marketing,Basic,Cloud Engineer
+301,"Recruitment, Excel",,4,IT,Basic,HR Analyst
+302,"SEO, Google Analytics",MBA,3,Finance,Basic,Digital Marketer
+303,"Machine Learning, Statistics, Python, Deep Learning, SQL",BSc,4,,Advanced,Data Scientist
+304,"Machine Learning, Python, Deep Learning",MSc,,Marketing,Basic,Data Scientist
+305,"SEO, Content Writing, Google Analytics",BTech,five,HR,Intermediate,Digital Marketer
+306,,BA,,Marketing,Advanced,Software Engineer
+307,"Python, SQL, Statistics, Machine Learning",BTech,three,HR,Intermediate,Data Scientist
+308,"Statistics, Python, SQL",MSc,,HR,Advanced,Data Scientist
+309,"Excel, Power BI, Business Analysis, SQL",BTech,1,Finance,Intermediate,Business Analyst
+310,"Deep Learning, NLP, TensorFlow",BSc,,Finance,Basic,ML Engineer
+311,"C++, Algorithms",MBA,,IT,Advanced,Software Engineer
+312,"Cloud Security, Linux",BSc,five,Finance,Advanced,Cloud Engineer
+313,"Python, Deep Learning, TensorFlow, NLP",MBA,three,,Basic,ML Engineer
+314,"TensorFlow, Python, Deep Learning",BSc,three,Finance,Basic,ML Engineer
+315,"Machine Learning, Deep Learning",,,IT,Advanced,Data Scientist
+316,"C++, Algorithms, Data Structures",BSc,,Marketing,Basic,Software Engineer
+317,"Python, Machine Learning, Statistics, SQL, Deep Learning",MBA,7,Finance,Intermediate,Data Scientist
+318,,BA,three,,Basic,Backend Developer
+319,"Deep Learning, NLP, TensorFlow",BTech,0,HR,Basic,ML Engineer
+320,"Google Analytics, SEO",MBA,five,Marketing,Advanced,Digital Marketer
+321,"Content Writing, Google Analytics, SEO",BSc,five,Marketing,Basic,Digital Marketer
+322,"HR Analytics, Excel, Recruitment",MSc,three,,Advanced,HR Analyst
+323,"Deep Learning, SQL, Machine Learning",MSc,three,Marketing,Advanced,Data Scientist
+324,"Deep Learning, Machine Learning, Statistics, Python",BSc,five,IT,Basic,Data Scientist
+325,"Spring Boot, Java, SQL, Microservices",MSc,three,Finance,Intermediate,Backend Developer
+326,"Machine Learning, Deep Learning",MSc,five,HR,Advanced,Data Scientist
+327,"Power BI, SQL, Excel",MBA,,Marketing,Basic,Business Analyst
+328,"SEO, Google Analytics, Content Writing",,five,IT,Advanced,Digital Marketer
+329,"Algorithms, C++, Data Structures",BA,five,Finance,Advanced,Software Engineer
+330,"Data Structures, C++",MSc,5,Finance,Advanced,Software Engineer
+331,"Power BI, SQL, Excel, Business Analysis",MSc,three,Marketing,Basic,Business Analyst
+332,"SQL, Deep Learning",MBA,three,HR,Intermediate,Data Scientist
+333,"SEO, Content Writing, Google Analytics",BSc,,Marketing,Basic,Digital Marketer
+334,"AWS, Cloud Security, Linux",BSc,,,Basic,Cloud Engineer
+335,"Cloud Security, Networking, AWS, Linux",MBA,three,Finance,Basic,Cloud Engineer
+336,"SQL, Excel, Business Analysis",MSc,five,Finance,Basic,Business Analyst
+337,"Deep Learning, SQL, Python, Statistics, Machine Learning",,,,Intermediate,Data Scientist
+338,"Java, SQL",MBA,five,IT,Intermediate,Backend Developer
+339,"Selenium, Test Cases, Manual Testing",MBA,,Marketing,Basic,QA Engineer
+340,"Recruitment, HR Analytics",MSc,five,,Basic,HR Analyst
+341,"HTML, React, CSS, JavaScript",MBA,three,,Intermediate,Frontend Developer
+342,"Google Analytics, SEO, Content Writing",,4,IT,Advanced,Digital Marketer
+343,"C++, Data Structures",BTech,three,Finance,Basic,Software Engineer
+344,"Test Cases, Selenium",MSc,three,Marketing,Advanced,QA Engineer
+345,"Business Analysis, Power BI",BA,five,HR,Basic,Business Analyst
+346,"C++, Data Structures, Algorithms",BA,2,IT,Intermediate,Software Engineer
+347,"Content Writing, Google Analytics, SEO",MBA,,IT,Basic,Digital Marketer
+348,"TensorFlow, NLP, Deep Learning",MSc,,Finance,Basic,ML Engineer
+349,"Recruitment, Excel, HR Analytics",MBA,five,IT,Basic,HR Analyst
+350,"React, CSS, JavaScript",BTech,6,HR,Advanced,Frontend Developer
+351,"Excel, HR Analytics, Recruitment",BA,,,Basic,HR Analyst
+352,"CSS, HTML",MSc,3,Finance,Intermediate,Frontend Developer
+353,"Cloud Security, Networking, AWS",MBA,10,,Intermediate,Cloud Engineer
+354,"JavaScript, CSS, HTML",MBA,4,IT,Basic,Frontend Developer
+355,"C++, Algorithms",MBA,three,,Basic,Software Engineer
+356,"Machine Learning, Deep Learning, Statistics, Python, SQL",,five,Marketing,Intermediate,Data Scientist
+357,"Selenium, Test Cases, Manual Testing",BA,five,HR,Advanced,QA Engineer
+358,"Power BI, Business Analysis",BSc,five,HR,Basic,Business Analyst
+359,"Networking, Linux, Cloud Security",BA,five,Finance,Basic,Cloud Engineer
+360,"Algorithms, Data Structures, C++",MSc,,HR,Intermediate,Software Engineer
+361,"Test Cases, Manual Testing",,three,HR,Advanced,QA Engineer
+362,"Networking, AWS, Cloud Security, Linux",MSc,,,Basic,Cloud Engineer
+363,"AWS, Cloud Security, Linux, Networking",MSc,,Marketing,Intermediate,Cloud Engineer
+364,"Data Structures, C++, Algorithms",BTech,0,,Basic,Software Engineer
+365,"Selenium, Manual Testing, Test Cases",BA,three,HR,Basic,QA Engineer
+366,"Linux, AWS, Cloud Security, Networking",BSc,three,IT,Intermediate,Cloud Engineer
+367,"TensorFlow, NLP",BSc,,Finance,Advanced,ML Engineer
+368,,BTech,6,Marketing,Basic,QA Engineer
+369,"Linux, AWS, Networking, Cloud Security",BSc,five,HR,Advanced,Cloud Engineer
+370,"C++, Algorithms, Data Structures",BA,five,,Advanced,Software Engineer
+371,"Linux, Cloud Security, Networking",MBA,three,IT,Basic,Cloud Engineer
+372,"Spring Boot, Java, Microservices, SQL",BSc,five,HR,Advanced,Backend Developer
+373,,BSc,10,HR,Intermediate,ML Engineer
+374,"Test Cases, Selenium",,three,IT,Intermediate,QA Engineer
+375,"Test Cases, Selenium",BSc,three,,Advanced,QA Engineer
+376,"Data Structures, C++",BTech,,Marketing,Advanced,Software Engineer
+377,"SQL, Spring Boot, Java",,,HR,Intermediate,Backend Developer
+378,"Java, Microservices",,1,HR,Basic,Backend Developer
+379,"Excel, Power BI, Business Analysis, SQL",MSc,three,Marketing,Intermediate,Business Analyst
+380,"Machine Learning, Python",MSc,five,HR,Advanced,Data Scientist
+381,"Excel, Business Analysis",MBA,three,,Intermediate,Business Analyst
+382,"Power BI, Excel, Business Analysis",MSc,,HR,Advanced,Business Analyst
+383,"HR Analytics, Excel, Recruitment",BTech,2,IT,Intermediate,HR Analyst
+384,"Algorithms, Data Structures, C++",BA,,IT,Advanced,Software Engineer
+385,"React, HTML, CSS",,7,Marketing,Basic,Frontend Developer
+386,"Google Analytics, Content Writing",,8,Finance,Intermediate,Digital Marketer
+387,"Cloud Security, AWS, Networking, Linux",MBA,three,HR,Basic,Cloud Engineer
+388,"Power BI, Excel, SQL",BA,4,HR,Intermediate,Business Analyst
+389,"SQL, Spring Boot",MBA,,HR,Intermediate,Backend Developer
+390,"Excel, Business Analysis, SQL",BSc,6,IT,Advanced,Business Analyst
+391,"Algorithms, C++, Data Structures",BTech,five,HR,Intermediate,Software Engineer
+392,"Google Analytics, Content Writing, SEO",BTech,1,IT,Intermediate,Digital Marketer
+393,"Networking, Cloud Security, Linux, AWS",,three,HR,Basic,Cloud Engineer
+394,"TensorFlow, Python, NLP, Deep Learning",BTech,,Marketing,Basic,ML Engineer
+395,"Test Cases, Manual Testing",BA,,Finance,Intermediate,QA Engineer
+396,"Deep Learning, SQL",BTech,,,Basic,Data Scientist
+397,"React, JavaScript",MBA,five,HR,Advanced,Frontend Developer
+398,"SQL, Spring Boot, Microservices",BA,three,,Intermediate,Backend Developer
+399,"Google Analytics, SEO, Content Writing",,five,Finance,Advanced,Digital Marketer
+400,"JavaScript, React, HTML, CSS",,,HR,Advanced,Frontend Developer
+401,"Content Writing, SEO, Google Analytics",,,IT,Basic,Digital Marketer
+402,"NLP, Deep Learning",,three,Marketing,Basic,ML Engineer
+403,"Content Writing, Google Analytics",BA,three,HR,Basic,Digital Marketer
+404,"Google Analytics, SEO, Content Writing",,,Marketing,Advanced,Digital Marketer
+405,"Statistics, Machine Learning",,,Marketing,Advanced,Data Scientist
+406,"Google Analytics, SEO",,,IT,Basic,Digital Marketer
+407,"HTML, CSS, React, JavaScript",BA,five,Marketing,Basic,Frontend Developer
+408,"Linux, AWS, Networking",,5,,Advanced,Cloud Engineer
+409,"NLP, Python, TensorFlow",BA,three,IT,Advanced,ML Engineer
+410,"React, HTML, CSS",MSc,three,Marketing,Intermediate,Frontend Developer
+411,"SQL, Microservices, Java, Spring Boot",,five,,Advanced,Backend Developer
+412,"Microservices, Spring Boot",,,Marketing,Basic,Backend Developer
+413,"Google Analytics, Content Writing, SEO",BTech,five,Marketing,Advanced,Digital Marketer
+414,"SQL, Power BI",BTech,8,Finance,Advanced,Business Analyst
+415,"Manual Testing, Selenium",BTech,10,IT,Intermediate,QA Engineer
+416,"AWS, Cloud Security",BA,three,IT,Advanced,Cloud Engineer
+417,"SQL, Spring Boot, Microservices",BSc,,HR,Advanced,Backend Developer
+418,"Excel, Power BI, Business Analysis, SQL",BSc,five,Marketing,Advanced,Business Analyst
+419,"Python, TensorFlow, NLP, Deep Learning",BA,6,Finance,Basic,ML Engineer
+420,"Test Cases, Manual Testing, Selenium",BSc,five,,Advanced,QA Engineer
+421,"HTML, React",BSc,,Marketing,Basic,Frontend Developer
+422,"Cloud Security, Networking",BTech,three,,Intermediate,Cloud Engineer
+423,"Spring Boot, Microservices",BA,9,HR,Advanced,Backend Developer
+424,"Content Writing, SEO",BA,4,HR,Intermediate,Digital Marketer
+425,"Linux, AWS",MSc,4,HR,Intermediate,Cloud Engineer
+426,"Networking, Cloud Security, AWS, Linux",MSc,,Finance,Basic,Cloud Engineer
+427,"Selenium, Manual Testing, Test Cases",MSc,,HR,Advanced,QA Engineer
+428,"Excel, SQL",,three,IT,Advanced,Business Analyst
+429,"Excel, Power BI",BTech,,IT,Advanced,Business Analyst
+430,"Deep Learning, NLP, Python, TensorFlow",BA,three,Marketing,Basic,ML Engineer
+431,"Recruitment, HR Analytics",BA,8,Finance,Advanced,HR Analyst
+432,,MBA,five,Finance,Basic,Frontend Developer
+433,"TensorFlow, Python, NLP",MBA,five,IT,Basic,ML Engineer
+434,"Networking, Cloud Security",MBA,three,Marketing,Advanced,Cloud Engineer
+435,"Power BI, SQL, Excel, Business Analysis",MBA,five,,Basic,Business Analyst
+436,"Content Writing, SEO",MSc,3,Finance,Basic,Digital Marketer
+437,"JavaScript, React",MSc,three,IT,Intermediate,Frontend Developer
+438,,BA,three,,Basic,HR Analyst
+439,"HTML, JavaScript, React, CSS",BA,five,HR,Advanced,Frontend Developer
+440,"Algorithms, Data Structures",MBA,three,HR,Basic,Software Engineer
+441,"Spring Boot, Microservices, Java",,five,Marketing,Intermediate,Backend Developer
+442,"C++, Data Structures",BTech,three,,Advanced,Software Engineer
+443,"Test Cases, Manual Testing",BA,,IT,Advanced,QA Engineer
+444,"SEO, Content Writing",BA,three,IT,Advanced,Digital Marketer
+445,"Selenium, Manual Testing, Test Cases",MBA,,Marketing,Advanced,QA Engineer
+446,"Data Structures, C++",BSc,,Marketing,Advanced,Software Engineer
+447,"Content Writing, SEO, Google Analytics",MBA,0,Finance,Advanced,Digital Marketer
+448,"Networking, AWS, Cloud Security",BA,five,HR,Advanced,Cloud Engineer
+449,"Networking, Cloud Security, Linux, AWS",BA,,,Intermediate,Cloud Engineer
+450,"NLP, Deep Learning, TensorFlow",MBA,2,Finance,Basic,ML Engineer
+451,"SQL, Spring Boot, Java, Microservices",BTech,6,HR,Advanced,Backend Developer
+452,"Manual Testing, Selenium",BSc,five,HR,Intermediate,QA Engineer
+453,"Algorithms, C++, Data Structures",BTech,,,Intermediate,Software Engineer
+454,"Spring Boot, Microservices",,2,IT,Basic,Backend Developer
+455,"Business Analysis, SQL, Power BI",,three,IT,Basic,Business Analyst
+456,"Google Analytics, Content Writing, SEO",BTech,three,HR,Intermediate,Digital Marketer
+457,"Data Structures, C++",BA,6,Marketing,Intermediate,Software Engineer
+458,"Power BI, Business Analysis, SQL, Excel",MSc,,HR,Advanced,Business Analyst
+459,"Recruitment, Excel",BTech,4,Finance,Intermediate,HR Analyst
+460,"Test Cases, Manual Testing, Selenium",,five,Marketing,Basic,QA Engineer
+461,"Content Writing, Google Analytics",MSc,three,Finance,Advanced,Digital Marketer
+462,"Spring Boot, Java, Microservices",BTech,three,,Intermediate,Backend Developer
+463,"HTML, React",BA,,IT,Intermediate,Frontend Developer
+464,"Networking, Linux, Cloud Security, AWS",BA,five,Finance,Basic,Cloud Engineer
+465,"Content Writing, SEO, Google Analytics",BSc,three,,Intermediate,Digital Marketer
+466,"AWS, Cloud Security, Networking, Linux",BA,9,Marketing,Basic,Cloud Engineer
+467,"SEO, Content Writing, Google Analytics",MBA,five,HR,Basic,Digital Marketer
+468,"Selenium, Test Cases, Manual Testing",BA,three,Finance,Basic,QA Engineer
+469,"Deep Learning, TensorFlow",,three,Finance,Intermediate,ML Engineer
+470,"SQL, Deep Learning, Python",MSc,five,Marketing,Advanced,Data Scientist
+471,"Data Structures, C++",MSc,2,HR,Advanced,Software Engineer
+472,"Power BI, SQL, Business Analysis",MBA,five,IT,Intermediate,Business Analyst
+473,"Algorithms, C++",BA,five,HR,Advanced,Software Engineer
+474,"Recruitment, HR Analytics",,three,Marketing,Intermediate,HR Analyst
+475,"C++, Algorithms, Data Structures",,three,Marketing,Advanced,Software Engineer
+476,"Deep Learning, TensorFlow, NLP, Python",BTech,,IT,Basic,ML Engineer
+477,"Microservices, SQL, Java, Spring Boot",BSc,,HR,Advanced,Backend Developer
+478,"SQL, Python",BSc,five,HR,Intermediate,Data Scientist
+479,"Microservices, Spring Boot",BTech,three,IT,Basic,Backend Developer
+480,"Cloud Security, Linux, Networking",,,,Basic,Cloud Engineer
+481,"Algorithms, Data Structures, C++",BSc,,HR,Intermediate,Software Engineer
+482,"Networking, AWS, Linux",BTech,0,Marketing,Intermediate,Cloud Engineer
+483,,MBA,five,Marketing,Advanced,HR Analyst
+484,"Microservices, Java",BTech,,HR,Intermediate,Backend Developer
+485,"Java, Spring Boot, SQL",,five,,Intermediate,Backend Developer
+486,"Manual Testing, Test Cases",MBA,five,,Intermediate,QA Engineer
+487,"Deep Learning, Python, TensorFlow, NLP",BSc,2,Finance,Basic,ML Engineer
+488,"TensorFlow, NLP, Deep Learning",BSc,three,HR,Basic,ML Engineer
+489,"Networking, Linux, Cloud Security",BTech,7,IT,Intermediate,Cloud Engineer
+490,"Test Cases, Selenium",MSc,three,HR,Basic,QA Engineer
+491,"SQL, Business Analysis, Power BI, Excel",BSc,three,,Advanced,Business Analyst
+492,"SQL, Microservices, Spring Boot",BSc,three,,Advanced,Backend Developer
+493,"Business Analysis, Power BI, SQL",,five,Finance,Basic,Business Analyst
+494,"SQL, Spring Boot, Java, Microservices",BTech,4,IT,Basic,Backend Developer
+495,"Algorithms, C++, Data Structures",BSc,three,,Intermediate,Software Engineer
+496,"Statistics, Machine Learning",BTech,8,Marketing,Advanced,Data Scientist
+497,"Linux, AWS, Cloud Security",BSc,three,HR,Advanced,Cloud Engineer
+498,"HR Analytics, Recruitment, Excel",MSc,three,HR,Intermediate,HR Analyst
+499,"C++, Algorithms",BA,five,Marketing,Intermediate,Software Engineer
+500,"Machine Learning, Python, Statistics, Deep Learning, SQL",BA,5,HR,Basic,Data Scientist
+501,"Google Analytics, SEO, Content Writing",BSc,,IT,Advanced,Digital Marketer
+502,"SQL, Excel",BTech,three,IT,Basic,Business Analyst
+503,"Algorithms, Data Structures, C++",,five,IT,Basic,Software Engineer
+504,"SQL, Java, Spring Boot, Microservices",,,IT,Advanced,Backend Developer
+505,"Python, NLP, Deep Learning, TensorFlow",BSc,three,IT,Advanced,ML Engineer
+506,"SQL, Java, Microservices, Spring Boot",BA,three,HR,Advanced,Backend Developer
+507,"Power BI, Business Analysis, SQL, Excel",BA,three,HR,Advanced,Business Analyst
+508,"Linux, Networking, Cloud Security, AWS",MBA,five,HR,Advanced,Cloud Engineer
+509,"Linux, Networking, AWS, Cloud Security",MBA,five,HR,Intermediate,Cloud Engineer
+510,"Statistics, Python",MSc,three,IT,Intermediate,Data Scientist
+511,"Microservices, Java",MBA,three,Marketing,Basic,Backend Developer
+512,"JavaScript, React, HTML",BSc,five,,Intermediate,Frontend Developer
+513,"Algorithms, C++",,,,Basic,Software Engineer
+514,"C++, Data Structures, Algorithms",MBA,five,HR,Basic,Software Engineer
+515,"Java, Microservices, Spring Boot, SQL",BA,4,Finance,Intermediate,Backend Developer
+516,"SEO, Google Analytics",BA,,,Advanced,Digital Marketer
+517,"Business Analysis, SQL",BSc,three,HR,Advanced,Business Analyst
+518,"Statistics, Python, Machine Learning, Deep Learning, SQL",MBA,,HR,Advanced,Data Scientist
+519,"Algorithms, C++",MBA,3,Marketing,Advanced,Software Engineer
+520,"C++, Data Structures",MSc,five,Marketing,Advanced,Software Engineer
+521,"Machine Learning, Statistics, SQL, Deep Learning",BTech,three,Finance,Advanced,Data Scientist
+522,"AWS, Cloud Security",BTech,three,Marketing,Basic,Cloud Engineer
+523,"AWS, Linux, Networking, Cloud Security",BA,five,Finance,Basic,Cloud Engineer
+524,"Google Analytics, Content Writing, SEO",,10,,Basic,Digital Marketer
+525,"Python, TensorFlow",,five,IT,Basic,ML Engineer
+526,"Test Cases, Selenium, Manual Testing",,five,HR,Basic,QA Engineer
+527,"Selenium, Test Cases",BA,9,HR,Advanced,QA Engineer
+528,"Machine Learning, Statistics",BTech,,IT,Intermediate,Data Scientist
+529,"Networking, AWS, Linux",BSc,five,,Intermediate,Cloud Engineer
+530,"Microservices, Spring Boot",MBA,three,,Advanced,Backend Developer
+531,"Data Structures, C++",MSc,three,,Intermediate,Software Engineer
+532,"Excel, HR Analytics",MSc,three,,Basic,HR Analyst
+533,"Test Cases, Manual Testing",,5,IT,Basic,QA Engineer
+534,"AWS, Linux",,,Marketing,Basic,Cloud Engineer
+535,"Spring Boot, Java",BA,five,Finance,Advanced,Backend Developer
+536,"Java, Spring Boot",BA,,HR,Advanced,Backend Developer
+537,"Cloud Security, Linux",BTech,three,IT,Intermediate,Cloud Engineer
+538,"SQL, Machine Learning, Statistics, Python",MBA,3,,Intermediate,Data Scientist
+539,"Linux, Cloud Security, Networking",MBA,,,Advanced,Cloud Engineer
+540,"Algorithms, C++",BSc,,Finance,Advanced,Software Engineer
+541,"Google Analytics, SEO, Content Writing",MBA,8,HR,Intermediate,Digital Marketer
+542,"TensorFlow, Deep Learning, NLP",BTech,9,HR,Advanced,ML Engineer
+543,"HR Analytics, Excel",MSc,three,HR,Basic,HR Analyst
+544,"CSS, React, HTML",,five,Finance,Advanced,Frontend Developer
+545,"Excel, Power BI",,five,HR,Advanced,Business Analyst
+546,"Content Writing, Google Analytics",BA,three,Finance,Basic,Digital Marketer
+547,"HTML, CSS",MBA,five,Marketing,Advanced,Frontend Developer
+548,,MBA,five,HR,Advanced,Frontend Developer
+549,"Machine Learning, Deep Learning, Statistics, SQL, Python",BA,,IT,Basic,Data Scientist
+550,"Google Analytics, SEO, Content Writing",MSc,three,IT,Basic,Digital Marketer
+551,"Statistics, Python, SQL, Deep Learning",MSc,three,,Advanced,Data Scientist
+552,"Data Structures, Algorithms",MSc,0,Marketing,Intermediate,Software Engineer
+553,"Excel, SQL, Power BI",MSc,2,Marketing,Advanced,Business Analyst
+554,"Test Cases, Manual Testing",,9,,Basic,QA Engineer
+555,"Recruitment, HR Analytics, Excel",BA,five,,Intermediate,HR Analyst
+556,,BSc,three,HR,Advanced,Digital Marketer
+557,"SQL, Power BI, Business Analysis, Excel",,five,Finance,Basic,Business Analyst
+558,"Microservices, Spring Boot, Java, SQL",BSc,five,Marketing,Intermediate,Backend Developer
+559,"Manual Testing, Test Cases",MBA,five,HR,Basic,QA Engineer
+560,"CSS, JavaScript, React",MBA,five,IT,Advanced,Frontend Developer
+561,"NLP, Deep Learning, Python, TensorFlow",MSc,five,IT,Basic,ML Engineer
+562,"NLP, TensorFlow",MBA,three,Finance,Advanced,ML Engineer
+563,"Power BI, Business Analysis, Excel",BTech,,Marketing,Intermediate,Business Analyst
+564,"NLP, Python",BTech,five,IT,Intermediate,ML Engineer
+565,"Content Writing, SEO",,five,,Intermediate,Digital Marketer
+566,"AWS, Networking",BSc,three,HR,Intermediate,Cloud Engineer
+567,"SEO, Content Writing",BSc,0,IT,Advanced,Digital Marketer
+568,"NLP, Deep Learning",MSc,five,Marketing,Advanced,ML Engineer
+569,"AWS, Linux, Cloud Security",BA,five,,Advanced,Cloud Engineer
+570,"Power BI, Business Analysis",,five,Marketing,Advanced,Business Analyst
+571,"Java, Spring Boot",BSc,five,Finance,Basic,Backend Developer
+572,"Excel, Recruitment",BTech,0,,Advanced,HR Analyst
+573,"Recruitment, HR Analytics, Excel",MBA,10,,Basic,HR Analyst
+574,"Business Analysis, Excel, SQL, Power BI",BTech,,Finance,Advanced,Business Analyst
+575,"Deep Learning, Python, TensorFlow",BSc,,HR,Basic,ML Engineer
+576,"Cloud Security, AWS, Linux",MBA,three,IT,Intermediate,Cloud Engineer
+577,"Content Writing, Google Analytics",BTech,,,Basic,Digital Marketer
+578,"Excel, Recruitment, HR Analytics",MBA,,,Intermediate,HR Analyst
+579,"SEO, Google Analytics",BA,,HR,Intermediate,Digital Marketer
+580,"Content Writing, SEO",BSc,,,Intermediate,Digital Marketer
+581,"AWS, Cloud Security, Networking",,2,Finance,Intermediate,Cloud Engineer
+582,"Content Writing, Google Analytics, SEO",,five,Marketing,Intermediate,Digital Marketer
+583,"AWS, Networking",MSc,,IT,Intermediate,Cloud Engineer
+584,"SEO, Content Writing",BTech,five,HR,Advanced,Digital Marketer
+585,"Algorithms, Data Structures, C++",BTech,,Finance,Intermediate,Software Engineer
+586,"React, CSS",,three,Finance,Basic,Frontend Developer
+587,"Python, Machine Learning",BTech,,IT,Basic,Data Scientist
+588,"Test Cases, Selenium, Manual Testing",MBA,,HR,Intermediate,QA Engineer
+589,"SQL, Microservices",BTech,,,Intermediate,Backend Developer
+590,"Manual Testing, Test Cases, Selenium",,5,IT,Basic,QA Engineer
+591,"Content Writing, SEO, Google Analytics",,,IT,Advanced,Digital Marketer
+592,"Google Analytics, SEO, Content Writing",BA,8,HR,Advanced,Digital Marketer
+593,"Networking, Linux, Cloud Security",BA,2,Marketing,Advanced,Cloud Engineer
+594,"C++, Data Structures, Algorithms",MSc,9,,Basic,Software Engineer
+595,"Python, Deep Learning, NLP",MSc,five,Marketing,Intermediate,ML Engineer
+596,"Deep Learning, Machine Learning",MSc,three,Finance,Intermediate,Data Scientist
+597,"Spring Boot, Microservices, Java",BA,5,Finance,Intermediate,Backend Developer
+598,"Manual Testing, Selenium, Test Cases",MSc,five,IT,Basic,QA Engineer
+599,"React, CSS, JavaScript",,three,HR,Intermediate,Frontend Developer
+600,"Deep Learning, Python",MSc,,,Advanced,ML Engineer
+601,"Deep Learning, Statistics",MSc,five,IT,Intermediate,Data Scientist
+602,"Data Structures, C++, Algorithms",BTech,five,Marketing,Advanced,Software Engineer
+603,"Python, Deep Learning",,6,HR,Intermediate,Data Scientist
+604,"Microservices, Spring Boot, Java, SQL",BA,0,Finance,Advanced,Backend Developer
+605,"Excel, Business Analysis, Power BI, SQL",,three,Finance,Intermediate,Business Analyst
+606,"Python, NLP, TensorFlow",,,Marketing,Intermediate,ML Engineer
+607,"JavaScript, HTML",BSc,,Marketing,Intermediate,Frontend Developer
+608,"HTML, CSS, React",MBA,,IT,Basic,Frontend Developer
+609,,BSc,4,,Advanced,Digital Marketer
+610,"Python, TensorFlow, Deep Learning",,10,HR,Intermediate,ML Engineer
+611,"JavaScript, CSS, HTML, React",,,IT,Advanced,Frontend Developer
+612,"SQL, Microservices",MSc,7,Marketing,Advanced,Backend Developer
+613,"Python, NLP, Deep Learning",MBA,five,Marketing,Advanced,ML Engineer
+614,"Java, Spring Boot",MBA,three,IT,Advanced,Backend Developer
+615,,BSc,three,,Basic,Cloud Engineer
+616,"Excel, Recruitment, HR Analytics",BSc,,IT,Intermediate,HR Analyst
+617,"Python, SQL, Deep Learning, Statistics",BA,,Finance,Advanced,Data Scientist
+618,"C++, Algorithms",MBA,,,Basic,Software Engineer
+619,"Spring Boot, Java, Microservices, SQL",BTech,4,,Basic,Backend Developer
+620,"Business Analysis, Power BI",BTech,three,HR,Intermediate,Business Analyst
+621,"Manual Testing, Test Cases, Selenium",MSc,3,IT,Basic,QA Engineer
+622,"Deep Learning, Python",BA,three,IT,Basic,ML Engineer
+623,,BSc,1,,Intermediate,Business Analyst
+624,"Test Cases, Manual Testing, Selenium",MBA,five,Finance,Basic,QA Engineer
+625,"Algorithms, C++",MSc,7,Marketing,Intermediate,Software Engineer
+626,"Machine Learning, Python, Statistics",BA,five,,Basic,Data Scientist
+627,"Recruitment, Excel",,3,HR,Intermediate,HR Analyst
+628,"HTML, React",MBA,five,Marketing,Intermediate,Frontend Developer
+629,"C++, Algorithms, Data Structures",BSc,three,HR,Advanced,Software Engineer
+630,"SQL, Power BI",,five,Marketing,Basic,Business Analyst
+631,"SQL, Excel, Power BI",BTech,three,IT,Intermediate,Business Analyst
+632,"C++, Data Structures, Algorithms",MSc,,Finance,Intermediate,Software Engineer
+633,"Microservices, Spring Boot, Java, SQL",BSc,2,Marketing,Basic,Backend Developer
+634,"Business Analysis, SQL, Excel",BA,three,Finance,Advanced,Business Analyst
+635,"Algorithms, C++",MBA,,Finance,Advanced,Software Engineer
+636,"Recruitment, Excel, HR Analytics",BA,three,Finance,Advanced,HR Analyst
+637,"HTML, CSS, React, JavaScript",MBA,7,HR,Advanced,Frontend Developer
+638,"Business Analysis, Excel, Power BI",MBA,8,Finance,Basic,Business Analyst
+639,"Linux, Networking, AWS",BTech,,HR,Advanced,Cloud Engineer
+640,"Data Structures, Algorithms",MSc,,HR,Advanced,Software Engineer
+641,"SQL, Statistics",MSc,8,,Advanced,Data Scientist
+642,"Algorithms, C++",BSc,five,,Advanced,Software Engineer
+643,"AWS, Linux",MSc,,Marketing,Basic,Cloud Engineer
+644,"Google Analytics, SEO",BSc,five,HR,Advanced,Digital Marketer
+645,"Algorithms, C++",BA,five,HR,Intermediate,Software Engineer
+646,"Statistics, Deep Learning",BSc,,HR,Advanced,Data Scientist
+647,"Content Writing, Google Analytics, SEO",MBA,,Finance,Intermediate,Digital Marketer
+648,"SQL, Business Analysis",BTech,three,,Advanced,Business Analyst
+649,"SQL, Machine Learning, Deep Learning, Statistics",BSc,,Marketing,Basic,Data Scientist
+650,"SQL, Power BI",MSc,five,Marketing,Intermediate,Business Analyst
+651,"Data Structures, Algorithms, C++",BTech,three,HR,Intermediate,Software Engineer
+652,"TensorFlow, Deep Learning",BA,,Finance,Advanced,ML Engineer
+653,"SEO, Google Analytics, Content Writing",MSc,three,,Basic,Digital Marketer
+654,"Recruitment, Excel, HR Analytics",MSc,8,Finance,Intermediate,HR Analyst
+655,"HR Analytics, Recruitment",MBA,1,Finance,Intermediate,HR Analyst
+656,"AWS, Networking",MSc,five,HR,Intermediate,Cloud Engineer
+657,"Algorithms, Data Structures",BSc,5,Finance,Advanced,Software Engineer
+658,"Content Writing, SEO",BSc,three,Marketing,Basic,Digital Marketer
+659,,BA,three,HR,Advanced,Software Engineer
+660,"Business Analysis, Excel, SQL, Power BI",MSc,9,HR,Basic,Business Analyst
+661,"Selenium, Test Cases, Manual Testing",MBA,five,,Basic,QA Engineer
+662,"SQL, Microservices, Spring Boot, Java",MBA,three,HR,Basic,Backend Developer
+663,"C++, Algorithms",BA,,Marketing,Basic,Software Engineer
+664,"C++, Algorithms, Data Structures",BA,five,HR,Advanced,Software Engineer
+665,"C++, Algorithms",BSc,five,Marketing,Advanced,Software Engineer
+666,"Deep Learning, Python, NLP",,three,HR,Basic,ML Engineer
+667,"TensorFlow, Deep Learning, Python",MBA,0,IT,Advanced,ML Engineer
+668,"Cloud Security, Networking, Linux, AWS",BSc,,Marketing,Advanced,Cloud Engineer
+669,"Data Structures, C++",MBA,9,Finance,Intermediate,Software Engineer
+670,,MSc,five,,Advanced,Frontend Developer
+671,"SQL, Power BI, Excel, Business Analysis",MSc,three,Marketing,Intermediate,Business Analyst
+672,"Networking, AWS",MSc,three,HR,Intermediate,Cloud Engineer
+673,"AWS, Cloud Security",BA,three,,Advanced,Cloud Engineer
+674,"Content Writing, Google Analytics",BSc,1,HR,Intermediate,Digital Marketer
+675,,BSc,five,Finance,Basic,ML Engineer
+676,"CSS, React, HTML, JavaScript",BSc,2,IT,Basic,Frontend Developer
+677,"Excel, HR Analytics, Recruitment",MSc,0,IT,Basic,HR Analyst
+678,"Python, Deep Learning, NLP, TensorFlow",MSc,three,IT,Basic,ML Engineer
+679,"JavaScript, React, CSS, HTML",BSc,three,IT,Advanced,Frontend Developer
+680,"Machine Learning, Statistics, Python",BSc,8,Finance,Advanced,Data Scientist
+681,"HR Analytics, Excel, Recruitment",MSc,10,HR,Intermediate,HR Analyst
+682,"Spring Boot, SQL, Java, Microservices",BTech,,HR,Intermediate,Backend Developer
+683,"Python, Deep Learning, TensorFlow, NLP",BA,,Marketing,Advanced,ML Engineer
+684,"HR Analytics, Recruitment",BSc,,HR,Advanced,HR Analyst
+685,"AWS, Networking",BA,7,IT,Basic,Cloud Engineer
+686,"React, JavaScript, HTML",BTech,2,Marketing,Basic,Frontend Developer
+687,"C++, Algorithms, Data Structures",BA,five,,Intermediate,Software Engineer
+688,"Selenium, Test Cases, Manual Testing",MBA,five,IT,Basic,QA Engineer
+689,"Deep Learning, Python, NLP",BSc,0,HR,Advanced,ML Engineer
+690,"SQL, Statistics, Python",,4,,Intermediate,Data Scientist
+691,"Recruitment, HR Analytics",BA,five,,Basic,HR Analyst
+692,,BTech,,,Advanced,Data Scientist
+693,"TensorFlow, Deep Learning, NLP, Python",BSc,,,Advanced,ML Engineer
+694,"Recruitment, Excel, HR Analytics",MBA,five,,Advanced,HR Analyst
+695,"Networking, AWS, Cloud Security",MSc,9,Marketing,Advanced,Cloud Engineer
+696,"Algorithms, Data Structures",MSc,6,HR,Intermediate,Software Engineer
+697,"Machine Learning, Deep Learning, Statistics",BSc,4,Marketing,Basic,Data Scientist
+698,"AWS, Networking",MBA,5,,Advanced,Cloud Engineer
+699,"Manual Testing, Selenium, Test Cases",MSc,,,Basic,QA Engineer
+700,"HR Analytics, Excel",,,Marketing,Basic,HR Analyst
+701,"Data Structures, Algorithms, C++",BA,7,Finance,Intermediate,Software Engineer
+702,"NLP, Deep Learning",BSc,three,,Basic,ML Engineer
+703,"Data Structures, C++, Algorithms",BSc,three,Marketing,Advanced,Software Engineer
+704,"NLP, Python, TensorFlow",MBA,five,,Basic,ML Engineer
+705,"Deep Learning, SQL, Python",,,,Advanced,Data Scientist
+706,"Test Cases, Manual Testing",BTech,,Marketing,Intermediate,QA Engineer
+707,"Manual Testing, Test Cases, Selenium",MSc,five,,Basic,QA Engineer
+708,"Manual Testing, Test Cases",MSc,3,HR,Intermediate,QA Engineer
+709,"Content Writing, SEO, Google Analytics",MSc,five,Marketing,Advanced,Digital Marketer
+710,"Google Analytics, SEO",BSc,7,Marketing,Advanced,Digital Marketer
+711,"Deep Learning, TensorFlow",,10,Finance,Basic,ML Engineer
+712,"Excel, Power BI, SQL, Business Analysis",MSc,three,Marketing,Advanced,Business Analyst
+713,"Selenium, Manual Testing",MSc,2,HR,Intermediate,QA Engineer
+714,"Python, TensorFlow, NLP, Deep Learning",BTech,,Marketing,Basic,ML Engineer
+715,"Networking, Linux, AWS",,10,IT,Advanced,Cloud Engineer
+716,"SQL, Spring Boot, Microservices",BTech,10,HR,Intermediate,Backend Developer
+717,"Statistics, Deep Learning, Python, SQL, Machine Learning",,three,Marketing,Advanced,Data Scientist
+718,"Selenium, Manual Testing",MSc,,HR,Basic,QA Engineer
+719,"JavaScript, React, HTML, CSS",BSc,five,IT,Advanced,Frontend Developer
+720,"React, JavaScript, HTML, CSS",MSc,three,,Basic,Frontend Developer
+721,"SQL, Power BI",,three,HR,Intermediate,Business Analyst
+722,"HR Analytics, Excel, Recruitment",BTech,five,IT,Intermediate,HR Analyst
+723,,BSc,three,,Advanced,Cloud Engineer
+724,"C++, Data Structures",BTech,five,IT,Intermediate,Software Engineer
+725,"Algorithms, Data Structures, C++",BA,five,IT,Basic,Software Engineer
+726,"Content Writing, Google Analytics, SEO",MSc,three,Marketing,Advanced,Digital Marketer
+727,"Excel, Recruitment, HR Analytics",MSc,three,Finance,Intermediate,HR Analyst
+728,"CSS, HTML, React",BTech,three,Marketing,Advanced,Frontend Developer
+729,"Excel, Recruitment",MBA,five,Finance,Advanced,HR Analyst
+730,"Test Cases, Selenium, Manual Testing",BTech,1,HR,Intermediate,QA Engineer
+731,"C++, Data Structures",MBA,,Marketing,Basic,Software Engineer
+732,"Google Analytics, SEO",MSc,three,HR,Basic,Digital Marketer
+733,,BTech,five,HR,Intermediate,Business Analyst
+734,"Networking, Linux, Cloud Security",BTech,five,Marketing,Advanced,Cloud Engineer
+735,"HR Analytics, Recruitment",BTech,three,Finance,Basic,HR Analyst
+736,,MSc,,,Intermediate,HR Analyst
+737,"Excel, HR Analytics, Recruitment",MSc,5,Finance,Basic,HR Analyst
+738,"Google Analytics, SEO, Content Writing",BSc,three,Finance,Intermediate,Digital Marketer
+739,"Excel, SQL, Business Analysis",BSc,five,Marketing,Basic,Business Analyst
+740,"SQL, Deep Learning",BSc,five,Marketing,Basic,Data Scientist
+741,"Data Structures, C++, Algorithms",BSc,five,IT,Advanced,Software Engineer
+742,"C++, Data Structures, Algorithms",MBA,three,IT,Basic,Software Engineer
+743,"SQL, Spring Boot",MBA,three,HR,Advanced,Backend Developer
+744,"TensorFlow, Deep Learning, Python, NLP",MBA,three,HR,Intermediate,ML Engineer
+745,"C++, Data Structures, Algorithms",MBA,three,IT,Basic,Software Engineer
+746,"Content Writing, SEO, Google Analytics",MBA,7,IT,Intermediate,Digital Marketer
+747,"TensorFlow, NLP",MSc,three,,Basic,ML Engineer
+748,"SEO, Google Analytics",MBA,,,Intermediate,Digital Marketer
+749,"AWS, Networking, Cloud Security",BTech,,HR,Basic,Cloud Engineer
+750,"Power BI, SQL, Business Analysis",MSc,,Marketing,Basic,Business Analyst
+751,"Java, Microservices",BSc,five,HR,Advanced,Backend Developer
+752,"SQL, Python",MBA,three,HR,Advanced,Data Scientist
+753,"Data Structures, Algorithms, C++",BSc,4,Finance,Basic,Software Engineer
+754,"Python, Machine Learning, SQL",MBA,three,,Basic,Data Scientist
+755,"Business Analysis, Excel, SQL",BTech,6,HR,Intermediate,Business Analyst
+756,"Recruitment, Excel",MBA,five,IT,Intermediate,HR Analyst
+757,,MBA,five,HR,Advanced,Data Scientist
+758,"C++, Algorithms, Data Structures",MSc,five,HR,Intermediate,Software Engineer
+759,"Power BI, SQL, Business Analysis",BTech,three,HR,Intermediate,Business Analyst
+760,"HR Analytics, Excel",,five,HR,Basic,HR Analyst
+761,"Deep Learning, TensorFlow, NLP, Python",,three,IT,Advanced,ML Engineer
+762,"Excel, HR Analytics",MBA,,HR,Intermediate,HR Analyst
+763,"Java, SQL",BTech,five,Finance,Advanced,Backend Developer
+764,"Statistics, SQL",BTech,three,HR,Intermediate,Data Scientist
+765,"AWS, Networking, Linux",MBA,2,HR,Basic,Cloud Engineer
+766,"Excel, Power BI, Business Analysis, SQL",MSc,2,Finance,Advanced,Business Analyst
+767,"Deep Learning, NLP, TensorFlow, Python",BTech,five,IT,Basic,ML Engineer
+768,"Excel, HR Analytics, Recruitment",BSc,five,Marketing,Intermediate,HR Analyst
+769,"Test Cases, Manual Testing, Selenium",BTech,,HR,Intermediate,QA Engineer
+770,"Test Cases, Selenium, Manual Testing",,three,,Basic,QA Engineer
+771,"Power BI, SQL, Excel",BSc,6,Finance,Advanced,Business Analyst
+772,,MSc,five,,Advanced,Data Scientist
+773,"React, CSS, HTML, JavaScript",MSc,,IT,Basic,Frontend Developer
+774,"Content Writing, SEO, Google Analytics",MSc,3,,Intermediate,Digital Marketer
+775,"HTML, JavaScript",MSc,five,HR,Advanced,Frontend Developer
+776,"Excel, SQL, Power BI, Business Analysis",BSc,1,HR,Intermediate,Business Analyst
+777,"Data Structures, Algorithms",MSc,three,,Advanced,Software Engineer
+778,"React, JavaScript, HTML, CSS",MSc,three,HR,Basic,Frontend Developer
+779,"React, CSS, HTML, JavaScript",MBA,,Finance,Intermediate,Frontend Developer
+780,"Business Analysis, Power BI, SQL",MBA,,HR,Advanced,Business Analyst
+781,"Manual Testing, Test Cases",,,,Advanced,QA Engineer
+782,"SQL, Business Analysis, Power BI, Excel",BSc,five,,Intermediate,Business Analyst
+783,"Power BI, Business Analysis",BSc,4,Marketing,Intermediate,Business Analyst
+784,"Networking, Linux, AWS",MBA,three,IT,Intermediate,Cloud Engineer
+785,"TensorFlow, NLP",MSc,7,IT,Basic,ML Engineer
+786,"Test Cases, Selenium, Manual Testing",,,,Basic,QA Engineer
+787,"React, CSS, JavaScript, HTML",,5,,Intermediate,Frontend Developer
+788,"Selenium, Test Cases",MBA,8,Marketing,Advanced,QA Engineer
+789,"Excel, Power BI",BSc,five,,Basic,Business Analyst
+790,"Java, Microservices, SQL, Spring Boot",BA,8,Finance,Basic,Backend Developer
+791,"TensorFlow, NLP",BA,,,Intermediate,ML Engineer
+792,"Selenium, Manual Testing",BSc,,,Intermediate,QA Engineer
+793,"Manual Testing, Test Cases, Selenium",BTech,three,Marketing,Basic,QA Engineer
+794,"React, JavaScript, HTML",,five,IT,Intermediate,Frontend Developer
+795,"Selenium, Manual Testing",BSc,five,IT,Basic,QA Engineer
+796,"Spring Boot, SQL, Microservices, Java",BA,4,HR,Basic,Backend Developer
+797,"Recruitment, Excel",BA,five,IT,Basic,HR Analyst
+798,"Content Writing, Google Analytics",BA,7,Finance,Basic,Digital Marketer
+799,"Linux, AWS, Cloud Security, Networking",BA,0,Marketing,Advanced,Cloud Engineer
+800,"HTML, CSS",MBA,five,Marketing,Advanced,Frontend Developer
+801,"Microservices, Java, SQL, Spring Boot",BSc,4,Finance,Advanced,Backend Developer
+802,"Content Writing, SEO, Google Analytics",,five,HR,Intermediate,Digital Marketer
+803,,,five,Finance,Advanced,Backend Developer
+804,"Python, Deep Learning, Statistics, SQL, Machine Learning",BA,,IT,Advanced,Data Scientist
+805,"Excel, Power BI, SQL, Business Analysis",MSc,,HR,Basic,Business Analyst
+806,,,,IT,Intermediate,Data Scientist
+807,"AWS, Networking",BTech,five,Finance,Intermediate,Cloud Engineer
+808,,,three,HR,Basic,Cloud Engineer
+809,"Deep Learning, Python, NLP, TensorFlow",BTech,three,Marketing,Advanced,ML Engineer
+810,,MBA,,IT,Intermediate,Backend Developer
+811,"Selenium, Manual Testing, Test Cases",BSc,five,Finance,Basic,QA Engineer
+812,"Deep Learning, TensorFlow, Python",BA,three,IT,Advanced,ML Engineer
+813,"SQL, Java, Microservices, Spring Boot",,five,IT,Basic,Backend Developer
+814,"Excel, Recruitment, HR Analytics",MSc,3,IT,Intermediate,HR Analyst
+815,"SEO, Content Writing",BSc,,IT,Basic,Digital Marketer
+816,"Test Cases, Manual Testing, Selenium",BA,,HR,Basic,QA Engineer
+817,"Excel, Power BI, Business Analysis, SQL",MBA,,Finance,Advanced,Business Analyst
+818,"Data Structures, Algorithms",BA,,IT,Intermediate,Software Engineer
+819,"Deep Learning, Statistics, SQL, Python, Machine Learning",BSc,1,,Basic,Data Scientist
+820,"Algorithms, Data Structures",BA,,HR,Basic,Software Engineer
+821,"Java, SQL",BA,five,Marketing,Intermediate,Backend Developer
+822,"C++, Data Structures",BSc,five,,Advanced,Software Engineer
+823,"CSS, JavaScript",BTech,8,Finance,Advanced,Frontend Developer
+824,"Microservices, Java",MBA,,,Advanced,Backend Developer
+825,"Networking, Cloud Security, Linux, AWS",BSc,three,HR,Basic,Cloud Engineer
+826,"Machine Learning, SQL, Statistics",MSc,three,HR,Basic,Data Scientist
+827,"Manual Testing, Selenium",BA,0,IT,Basic,QA Engineer
+828,"TensorFlow, NLP, Deep Learning",MSc,0,Finance,Basic,ML Engineer
+829,"TensorFlow, Deep Learning, Python, NLP",MSc,3,IT,Basic,ML Engineer
+830,"HTML, CSS, React",MSc,,Finance,Advanced,Frontend Developer
+831,"Algorithms, C++, Data Structures",BTech,three,,Intermediate,Software Engineer
+832,"Cloud Security, Networking, AWS",MSc,three,Finance,Intermediate,Cloud Engineer
+833,"Microservices, Java",BSc,,HR,Advanced,Backend Developer
+834,"C++, Data Structures",MBA,five,Finance,Intermediate,Software Engineer
+835,"Cloud Security, Networking, Linux, AWS",BA,,IT,Basic,Cloud Engineer
+836,"SQL, Java",MBA,three,,Basic,Backend Developer
+837,"AWS, Cloud Security, Networking",BTech,,,Basic,Cloud Engineer
+838,"Recruitment, HR Analytics, Excel",MBA,,Marketing,Intermediate,HR Analyst
+839,"Manual Testing, Selenium",MSc,five,IT,Intermediate,QA Engineer
+840,"Content Writing, SEO",BSc,1,,Basic,Digital Marketer
+841,"Networking, Linux",BA,five,Finance,Advanced,Cloud Engineer
+842,"SEO, Content Writing, Google Analytics",BA,,IT,Intermediate,Digital Marketer
+843,"Content Writing, SEO",BA,three,,Advanced,Digital Marketer
+844,"Recruitment, Excel, HR Analytics",,,HR,Basic,HR Analyst
+845,"HR Analytics, Excel, Recruitment",,three,IT,Intermediate,HR Analyst
+846,"Linux, Cloud Security, Networking",,,,Intermediate,Cloud Engineer
+847,"AWS, Networking, Cloud Security, Linux",BA,five,,Advanced,Cloud Engineer
+848,"Manual Testing, Selenium, Test Cases",BSc,,Marketing,Advanced,QA Engineer
+849,,,three,,Intermediate,HR Analyst
+850,"Machine Learning, Python, Deep Learning",,three,,Basic,Data Scientist
+851,"Recruitment, Excel",MBA,five,HR,Basic,HR Analyst
+852,"Business Analysis, SQL",BTech,,Finance,Basic,Business Analyst
+853,"Deep Learning, Python, TensorFlow",,three,HR,Intermediate,ML Engineer
+854,"Spring Boot, SQL",BTech,,,Intermediate,Backend Developer
+855,"Data Structures, Algorithms, C++",MBA,five,Marketing,Advanced,Software Engineer
+856,"TensorFlow, Deep Learning, Python",,,Finance,Advanced,ML Engineer
+857,"Data Structures, C++",,three,,Intermediate,Software Engineer
+858,"SQL, Business Analysis, Power BI, Excel",BA,5,Marketing,Intermediate,Business Analyst
+859,"Recruitment, Excel",BSc,8,HR,Intermediate,HR Analyst
+860,"Cloud Security, AWS, Linux, Networking",BTech,five,Marketing,Advanced,Cloud Engineer
+861,"Recruitment, Excel, HR Analytics",MBA,three,Finance,Intermediate,HR Analyst
+862,"TensorFlow, Python",BSc,9,,Advanced,ML Engineer
+863,"Manual Testing, Test Cases",MSc,five,Finance,Basic,QA Engineer
+864,"SQL, Python, Statistics",MSc,8,HR,Basic,Data Scientist
+865,"C++, Data Structures",BTech,three,Finance,Basic,Software Engineer
+866,"Python, Deep Learning, Machine Learning, SQL, Statistics",,3,Finance,Advanced,Data Scientist
+867,"React, JavaScript",,five,Finance,Advanced,Frontend Developer
+868,"SQL, Spring Boot, Java, Microservices",BTech,3,IT,Intermediate,Backend Developer
+869,"Cloud Security, AWS",MSc,three,,Intermediate,Cloud Engineer
+870,"Machine Learning, SQL",BSc,,,Advanced,Data Scientist
+871,"HTML, JavaScript, CSS",,,Finance,Intermediate,Frontend Developer
+872,"JavaScript, React, CSS, HTML",BA,5,HR,Intermediate,Frontend Developer
+873,"Google Analytics, SEO",BSc,3,Marketing,Basic,Digital Marketer
+874,"Test Cases, Manual Testing",MSc,three,Finance,Basic,QA Engineer
+875,"Test Cases, Manual Testing",MSc,,Finance,Intermediate,QA Engineer
+876,"AWS, Networking, Linux, Cloud Security",MSc,three,Marketing,Basic,Cloud Engineer
+877,"Java, Microservices, SQL, Spring Boot",BTech,,HR,Advanced,Backend Developer
+878,"SQL, Python",BTech,3,Finance,Basic,Data Scientist
+879,"SQL, Excel",MBA,8,Marketing,Basic,Business Analyst
+880,"SQL, Java",BA,three,HR,Advanced,Backend Developer
+881,"SQL, Java, Spring Boot",MBA,,HR,Advanced,Backend Developer
+882,"C++, Data Structures, Algorithms",MSc,,,Advanced,Software Engineer
+883,"CSS, React, JavaScript, HTML",BA,,,Intermediate,Frontend Developer
+884,"SQL, Power BI, Business Analysis",BSc,three,IT,Advanced,Business Analyst
+885,"Cloud Security, Linux, Networking",,,,Basic,Cloud Engineer
+886,"Manual Testing, Selenium",MBA,three,Marketing,Advanced,QA Engineer
+887,"Cloud Security, Networking, Linux, AWS",,,Finance,Basic,Cloud Engineer
+888,"Recruitment, Excel",MBA,three,Finance,Intermediate,HR Analyst
+889,"Spring Boot, Java, Microservices, SQL",BA,,IT,Advanced,Backend Developer
+890,"Spring Boot, SQL, Microservices",,,HR,Advanced,Backend Developer
+891,"Power BI, Excel",MBA,three,Marketing,Basic,Business Analyst
+892,"HTML, React, JavaScript",,,HR,Basic,Frontend Developer
+893,"CSS, JavaScript, HTML",BSc,,HR,Advanced,Frontend Developer
+894,"Spring Boot, Java",MBA,three,HR,Advanced,Backend Developer
+895,"Algorithms, C++",BSc,five,Marketing,Basic,Software Engineer
+896,,MSc,7,IT,Advanced,Cloud Engineer
+897,"C++, Algorithms",BA,8,Marketing,Intermediate,Software Engineer
+898,"HR Analytics, Recruitment, Excel",BTech,five,Marketing,Advanced,HR Analyst
+899,,,5,HR,Advanced,QA Engineer
+900,"HTML, JavaScript",BA,three,HR,Advanced,Frontend Developer
+901,"Manual Testing, Selenium",,five,Marketing,Advanced,QA Engineer
+902,"HR Analytics, Recruitment",MBA,6,IT,Advanced,HR Analyst
+903,"Test Cases, Manual Testing, Selenium",BSc,8,Marketing,Advanced,QA Engineer
+904,"SEO, Content Writing, Google Analytics",BTech,three,IT,Basic,Digital Marketer
+905,"Manual Testing, Selenium",MSc,five,HR,Advanced,QA Engineer
+906,"SQL, Power BI, Business Analysis, Excel",BA,three,IT,Advanced,Business Analyst
+907,"Cloud Security, Networking, Linux",MSc,three,IT,Basic,Cloud Engineer
+908,"SQL, Power BI, Excel",MSc,five,HR,Advanced,Business Analyst
+909,"Python, Machine Learning, SQL, Statistics",BTech,five,,Advanced,Data Scientist
+910,"C++, Data Structures",MSc,,Finance,Intermediate,Software Engineer
+911,"HR Analytics, Recruitment",MSc,2,,Advanced,HR Analyst
+912,"Business Analysis, Power BI, Excel",MBA,five,IT,Intermediate,Business Analyst
+913,"CSS, JavaScript, HTML, React",MSc,,Finance,Basic,Frontend Developer
+914,"Content Writing, Google Analytics, SEO",BA,,Marketing,Intermediate,Digital Marketer
+915,"SQL, Java, Microservices, Spring Boot",,9,Marketing,Intermediate,Backend Developer
+916,"CSS, React, JavaScript, HTML",,three,Finance,Advanced,Frontend Developer
+917,"Deep Learning, Python, Statistics, SQL",BTech,,IT,Basic,Data Scientist
+918,"Linux, AWS, Networking",BTech,five,HR,Basic,Cloud Engineer
+919,"Machine Learning, SQL",BTech,five,HR,Advanced,Data Scientist
+920,"Business Analysis, SQL, Power BI",BSc,5,IT,Intermediate,Business Analyst
+921,"SEO, Content Writing",BTech,4,HR,Intermediate,Digital Marketer
+922,"Test Cases, Manual Testing, Selenium",BA,5,Finance,Intermediate,QA Engineer
+923,"Deep Learning, SQL, Python, Statistics, Machine Learning",BA,10,Finance,Basic,Data Scientist
+924,"Content Writing, SEO, Google Analytics",BSc,three,,Intermediate,Digital Marketer
+925,"Python, Statistics",,three,IT,Basic,Data Scientist
+926,"NLP, Deep Learning",MBA,,Marketing,Advanced,ML Engineer
+927,"Linux, Networking, AWS, Cloud Security",MSc,3,Finance,Basic,Cloud Engineer
+928,"Algorithms, Data Structures",MBA,three,IT,Advanced,Software Engineer
+929,"Deep Learning, NLP, Python",MSc,,HR,Advanced,ML Engineer
+930,"CSS, HTML, React, JavaScript",BTech,three,Marketing,Intermediate,Frontend Developer
+931,"Test Cases, Manual Testing",BSc,five,,Intermediate,QA Engineer
+932,"Excel, SQL, Power BI",BTech,three,Marketing,Basic,Business Analyst
+933,"SQL, Business Analysis, Excel",MSc,three,,Intermediate,Business Analyst
+934,"Power BI, Business Analysis, SQL, Excel",BTech,9,Marketing,Intermediate,Business Analyst
+935,"React, CSS, HTML",,4,Finance,Advanced,Frontend Developer
+936,"React, JavaScript",,4,Marketing,Advanced,Frontend Developer
+937,"SQL, Microservices, Spring Boot, Java",BA,five,Marketing,Intermediate,Backend Developer
+938,"Selenium, Manual Testing",BSc,,IT,Basic,QA Engineer
+939,"Spring Boot, Microservices",BA,0,HR,Basic,Backend Developer
+940,"Selenium, Test Cases",BA,8,Finance,Advanced,QA Engineer
+941,"Deep Learning, Statistics, Python, SQL, Machine Learning",MSc,three,Finance,Advanced,Data Scientist
+942,"Cloud Security, Linux",BSc,three,Marketing,Advanced,Cloud Engineer
+943,"Java, Spring Boot, Microservices, SQL",,five,,Intermediate,Backend Developer
+944,,MBA,five,Marketing,Intermediate,Backend Developer
+945,"AWS, Linux",BSc,,HR,Intermediate,Cloud Engineer
+946,,,,Marketing,Basic,Backend Developer
+947,"Recruitment, HR Analytics, Excel",MSc,three,IT,Intermediate,HR Analyst
+948,"Excel, Recruitment",,6,Finance,Basic,HR Analyst
+949,"Java, SQL, Spring Boot",BTech,five,Finance,Intermediate,Backend Developer
+950,"Deep Learning, TensorFlow",,,Finance,Intermediate,ML Engineer
+951,"Manual Testing, Test Cases, Selenium",BA,three,IT,Advanced,QA Engineer
+952,"Microservices, Spring Boot",MSc,9,Marketing,Intermediate,Backend Developer
+953,"SQL, Power BI, Excel",BSc,three,Marketing,Advanced,Business Analyst
+954,"SQL, Java, Spring Boot, Microservices",BA,three,Finance,Basic,Backend Developer
+955,"Business Analysis, Excel",MBA,three,IT,Advanced,Business Analyst
+956,"Java, Spring Boot",BTech,five,Finance,Intermediate,Backend Developer
+957,"Manual Testing, Selenium, Test Cases",MSc,4,Marketing,Advanced,QA Engineer
+958,,,2,Marketing,Basic,QA Engineer
+959,"NLP, Deep Learning, Python",MBA,three,Marketing,Intermediate,ML Engineer
+960,"Python, NLP",,three,Marketing,Advanced,ML Engineer
+961,"C++, Data Structures, Algorithms",BSc,,Finance,Advanced,Software Engineer
+962,"C++, Algorithms",BSc,,,Advanced,Software Engineer
+963,"Cloud Security, AWS, Networking",BA,three,Marketing,Advanced,Cloud Engineer
+964,"Cloud Security, Networking, AWS",BA,6,,Basic,Cloud Engineer
+965,"JavaScript, React, HTML, CSS",,0,Finance,Advanced,Frontend Developer
+966,"Test Cases, Manual Testing, Selenium",MBA,,HR,Advanced,QA Engineer
+967,"TensorFlow, Python",BSc,three,,Intermediate,ML Engineer
+968,"Content Writing, SEO, Google Analytics",BSc,4,,Basic,Digital Marketer
+969,"TensorFlow, Deep Learning",BSc,five,Finance,Basic,ML Engineer
+970,"SEO, Content Writing",,five,,Intermediate,Digital Marketer
+971,"JavaScript, CSS, HTML",BTech,10,Marketing,Basic,Frontend Developer
+972,"Python, NLP",,five,,Advanced,ML Engineer
+973,"Spring Boot, SQL, Microservices",BTech,,HR,Intermediate,Backend Developer
+974,"HTML, CSS, React",BTech,three,Finance,Advanced,Frontend Developer
+975,"HR Analytics, Recruitment",BTech,five,HR,Advanced,HR Analyst
+976,"C++, Algorithms",,,HR,Basic,Software Engineer
+977,"Google Analytics, SEO",BSc,9,IT,Basic,Digital Marketer
+978,"Machine Learning, Python, Deep Learning",BSc,2,IT,Advanced,Data Scientist
+979,"AWS, Cloud Security, Networking, Linux",MSc,,Marketing,Intermediate,Cloud Engineer
+980,,BSc,4,IT,Advanced,Frontend Developer
+981,,MBA,three,HR,Basic,ML Engineer
+982,"Networking, AWS, Linux, Cloud Security",BTech,three,IT,Intermediate,Cloud Engineer
+983,"Networking, AWS",BA,5,Finance,Basic,Cloud Engineer
+984,"Test Cases, Manual Testing, Selenium",MSc,five,Marketing,Basic,QA Engineer
+985,"NLP, TensorFlow, Python",BTech,three,Marketing,Basic,ML Engineer
+986,"Test Cases, Selenium, Manual Testing",MSc,,Finance,Basic,QA Engineer
+987,"Linux, Cloud Security",MBA,five,HR,Advanced,Cloud Engineer
+988,"Linux, Cloud Security",MBA,,,Advanced,Cloud Engineer
+989,"Java, Microservices, Spring Boot",BTech,three,Marketing,Basic,Backend Developer
+990,"Microservices, SQL",BSc,three,Marketing,Intermediate,Backend Developer
+991,"React, HTML, CSS",BSc,three,Finance,Basic,Frontend Developer
+992,"HTML, JavaScript, CSS",,5,,Basic,Frontend Developer
+993,"Excel, HR Analytics",BSc,three,IT,Advanced,HR Analyst
+994,"Manual Testing, Selenium",,five,Marketing,Intermediate,QA Engineer
+995,"Python, Machine Learning, Deep Learning, Statistics",BSc,three,HR,Intermediate,Data Scientist
+996,"HR Analytics, Recruitment, Excel",BSc,three,,Intermediate,HR Analyst
+997,"CSS, React, HTML, JavaScript",BA,three,,Basic,Frontend Developer
+998,"Recruitment, HR Analytics, Excel",,2,HR,Basic,HR Analyst
+999,,MSc,five,Finance,Advanced,ML Engineer
+1000,"SQL, Power BI",BTech,five,IT,Basic,Business Analyst
+1001,,BSc,7,Marketing,Basic,ML Engineer
+1002,"Cloud Security, Networking, AWS",BTech,,IT,Intermediate,Cloud Engineer
+1003,"Test Cases, Manual Testing",BSc,,Marketing,Basic,QA Engineer
+1004,"React, HTML, JavaScript, CSS",BTech,three,,Advanced,Frontend Developer
+1005,"Data Structures, C++, Algorithms",MBA,five,IT,Advanced,Software Engineer
+1006,"Manual Testing, Test Cases",BSc,,Finance,Intermediate,QA Engineer
+1007,"Content Writing, SEO",MSc,five,Finance,Basic,Digital Marketer
+1008,"NLP, TensorFlow, Python, Deep Learning",MBA,,Marketing,Intermediate,ML Engineer
+1009,"React, HTML",BA,five,Finance,Intermediate,Frontend Developer
+1010,"Networking, Linux, AWS, Cloud Security",,,IT,Advanced,Cloud Engineer
+1011,"Deep Learning, Python, SQL",BA,five,HR,Basic,Data Scientist
+1012,"SQL, Microservices, Java",BA,,HR,Basic,Backend Developer
+1013,"Excel, SQL",BSc,three,Marketing,Intermediate,Business Analyst
+1014,,BTech,,HR,Basic,Software Engineer
+1015,"Java, Microservices, Spring Boot",MBA,five,Finance,Basic,Backend Developer
+1016,"SQL, Spring Boot",BSc,three,Marketing,Intermediate,Backend Developer
+1017,"Business Analysis, SQL, Excel",BSc,five,IT,Intermediate,Business Analyst
+1018,"Linux, AWS, Cloud Security",,,Finance,Advanced,Cloud Engineer
+1019,"Test Cases, Selenium, Manual Testing",,three,,Advanced,QA Engineer
+1020,"JavaScript, HTML, React",MSc,three,IT,Advanced,Frontend Developer
+1021,"Test Cases, Manual Testing, Selenium",BA,,IT,Basic,QA Engineer
+1022,"Spring Boot, SQL, Java, Microservices",BTech,five,,Basic,Backend Developer
+1023,"AWS, Linux, Networking",,8,HR,Intermediate,Cloud Engineer
+1024,"Selenium, Test Cases, Manual Testing",MSc,three,Finance,Advanced,QA Engineer
+1025,"Algorithms, Data Structures",,five,HR,Advanced,Software Engineer
+1026,"Python, Deep Learning, NLP, TensorFlow",MBA,10,IT,Intermediate,ML Engineer
+1027,"Algorithms, Data Structures",MBA,8,Finance,Basic,Software Engineer
+1028,"Excel, HR Analytics, Recruitment",MBA,five,HR,Advanced,HR Analyst
+1029,"Selenium, Manual Testing",,five,Marketing,Intermediate,QA Engineer
+1030,,MSc,0,,Advanced,QA Engineer
+1031,"Data Structures, C++, Algorithms",,,HR,Basic,Software Engineer
+1032,"C++, Data Structures, Algorithms",MBA,five,Finance,Basic,Software Engineer
+1033,"HTML, JavaScript, CSS, React",BTech,three,IT,Basic,Frontend Developer
+1034,"Python, Machine Learning, Deep Learning, Statistics, SQL",,three,Marketing,Basic,Data Scientist
+1035,"Spring Boot, SQL, Java, Microservices",MSc,five,IT,Basic,Backend Developer
+1036,"Python, SQL",MSc,9,Marketing,Basic,Data Scientist
+1037,"Business Analysis, SQL",BSc,,HR,Basic,Business Analyst
+1038,"Excel, Recruitment",MBA,five,Finance,Basic,HR Analyst
+1039,"TensorFlow, NLP",MSc,9,Marketing,Intermediate,ML Engineer
+1040,"C++, Data Structures",BA,three,IT,Advanced,Software Engineer
+1041,,BTech,three,Finance,Basic,Digital Marketer
+1042,"JavaScript, CSS, HTML",,five,Marketing,Intermediate,Frontend Developer
+1043,"HR Analytics, Recruitment, Excel",,three,Marketing,Intermediate,HR Analyst
+1044,"Power BI, Excel, Business Analysis, SQL",,,Marketing,Intermediate,Business Analyst
+1045,"Algorithms, Data Structures",MSc,three,IT,Intermediate,Software Engineer
+1046,"JavaScript, React",,five,,Intermediate,Frontend Developer
+1047,"Manual Testing, Test Cases",MSc,,Finance,Basic,QA Engineer
+1048,"Microservices, Spring Boot, Java, SQL",BSc,1,Marketing,Basic,Backend Developer
+1049,"Excel, HR Analytics, Recruitment",BSc,three,,Intermediate,HR Analyst
+1050,"Algorithms, Data Structures",MSc,,Finance,Basic,Software Engineer
+1051,"SQL, Python, Machine Learning, Statistics, Deep Learning",MSc,,,Intermediate,Data Scientist
+1052,"Java, Spring Boot, SQL, Microservices",MBA,five,IT,Advanced,Backend Developer
+1053,"Content Writing, SEO",MBA,,Marketing,Intermediate,Digital Marketer
+1054,"Cloud Security, AWS, Linux",,7,HR,Intermediate,Cloud Engineer
+1055,"Excel, Business Analysis, Power BI",MSc,0,HR,Basic,Business Analyst
+1056,"CSS, JavaScript",BSc,5,Marketing,Basic,Frontend Developer
+1057,"Power BI, Excel",MBA,five,Marketing,Advanced,Business Analyst
+1058,"React, HTML",BA,five,HR,Advanced,Frontend Developer
+1059,"HR Analytics, Excel",MSc,,Marketing,Advanced,HR Analyst
+1060,"Excel, Recruitment",BTech,4,Finance,Advanced,HR Analyst
+1061,"Business Analysis, Excel",MBA,3,HR,Basic,Business Analyst
+1062,"Recruitment, Excel",MSc,five,HR,Advanced,HR Analyst
+1063,"HTML, React, JavaScript, CSS",BA,,Finance,Intermediate,Frontend Developer
+1064,"Microservices, Spring Boot",BA,five,IT,Basic,Backend Developer
+1065,"HR Analytics, Excel",BTech,3,Marketing,Basic,HR Analyst
+1066,"Recruitment, HR Analytics, Excel",BTech,8,Finance,Intermediate,HR Analyst
+1067,"Google Analytics, Content Writing, SEO",BSc,five,HR,Advanced,Digital Marketer
+1068,"Selenium, Manual Testing",BA,three,,Intermediate,QA Engineer
+1069,"SEO, Google Analytics, Content Writing",BSc,three,,Intermediate,Digital Marketer
+1070,"Java, Spring Boot",BSc,,Finance,Advanced,Backend Developer
+1071,"TensorFlow, Python, NLP",MSc,five,IT,Basic,ML Engineer
+1072,"React, JavaScript, CSS, HTML",BTech,five,Finance,Intermediate,Frontend Developer
+1073,,MSc,five,IT,Basic,HR Analyst
+1074,,BSc,7,,Advanced,Data Scientist
+1075,"TensorFlow, Python",,1,Marketing,Intermediate,ML Engineer
+1076,"HR Analytics, Recruitment, Excel",MSc,five,Marketing,Advanced,HR Analyst
+1077,"Cloud Security, AWS, Linux, Networking",,,Finance,Intermediate,Cloud Engineer
+1078,"Excel, Recruitment",BTech,three,HR,Advanced,HR Analyst
+1079,"Business Analysis, Power BI, Excel",MBA,five,,Intermediate,Business Analyst
+1080,"TensorFlow, Python, Deep Learning",MBA,9,,Intermediate,ML Engineer
+1081,"Python, TensorFlow",BTech,three,,Intermediate,ML Engineer
+1082,"Data Structures, Algorithms",BSc,4,HR,Basic,Software Engineer
+1083,"Java, SQL, Spring Boot",,4,IT,Basic,Backend Developer
+1084,"NLP, TensorFlow",,three,Marketing,Basic,ML Engineer
+1085,"Java, Spring Boot, SQL",BTech,,HR,Intermediate,Backend Developer
+1086,"Selenium, Test Cases",MBA,five,Marketing,Advanced,QA Engineer
+1087,"CSS, React, HTML, JavaScript",BSc,three,Marketing,Advanced,Frontend Developer
+1088,"Recruitment, HR Analytics",,three,Marketing,Advanced,HR Analyst
+1089,"Networking, Linux, Cloud Security",BA,,IT,Intermediate,Cloud Engineer
+1090,"Power BI, Excel",BA,five,,Intermediate,Business Analyst
+1091,"Machine Learning, SQL, Statistics, Python, Deep Learning",BSc,,IT,Intermediate,Data Scientist
+1092,"Excel, SQL, Power BI",BA,5,,Advanced,Business Analyst
+1093,"Deep Learning, Machine Learning, Statistics",,three,Finance,Intermediate,Data Scientist
+1094,"Python, TensorFlow, Deep Learning, NLP",BSc,1,,Basic,ML Engineer
+1095,"Java, Spring Boot",BSc,,Marketing,Intermediate,Backend Developer
+1096,"Excel, Recruitment",BA,,IT,Intermediate,HR Analyst
+1097,"HTML, React, JavaScript, CSS",MSc,three,Marketing,Advanced,Frontend Developer
+1098,"Business Analysis, SQL, Power BI, Excel",MBA,6,Finance,Basic,Business Analyst
+1099,,,five,,Intermediate,ML Engineer
+1100,"Machine Learning, SQL, Statistics, Deep Learning",MSc,4,,Advanced,Data Scientist
+1101,"SQL, Microservices, Java",,three,,Intermediate,Backend Developer
+1102,"Recruitment, HR Analytics",,6,HR,Intermediate,HR Analyst
+1103,"HR Analytics, Recruitment",BA,five,Marketing,Advanced,HR Analyst
+1104,"C++, Algorithms, Data Structures",BSc,three,HR,Advanced,Software Engineer
+1105,"Excel, HR Analytics, Recruitment",MBA,,IT,Basic,HR Analyst
+1106,"C++, Algorithms, Data Structures",BSc,five,Finance,Intermediate,Software Engineer
+1107,"Business Analysis, SQL, Excel, Power BI",,five,Marketing,Basic,Business Analyst
+1108,"Spring Boot, SQL, Java, Microservices",,9,IT,Basic,Backend Developer
+1109,"Python, Statistics, Machine Learning",,9,,Intermediate,Data Scientist
+1110,"SQL, Microservices",BA,five,Finance,Basic,Backend Developer
+1111,"HR Analytics, Recruitment, Excel",BA,9,Marketing,Basic,HR Analyst
+1112,"SQL, Excel, Business Analysis",MSc,three,Marketing,Intermediate,Business Analyst
+1113,"Linux, Cloud Security",BA,three,,Intermediate,Cloud Engineer
+1114,"Test Cases, Manual Testing",MSc,,IT,Basic,QA Engineer
+1115,"Networking, AWS, Linux",,three,Marketing,Advanced,Cloud Engineer
+1116,"SQL, Python, Statistics",BSc,9,HR,Advanced,Data Scientist
+1117,"Algorithms, Data Structures",BSc,five,IT,Intermediate,Software Engineer
+1118,"Google Analytics, Content Writing",BTech,,IT,Basic,Digital Marketer
+1119,"Deep Learning, SQL, Statistics",BSc,10,HR,Intermediate,Data Scientist
+1120,"React, JavaScript, HTML",BA,,Marketing,Intermediate,Frontend Developer
+1121,"SQL, Java, Microservices",BTech,3,HR,Advanced,Backend Developer
+1122,"SEO, Google Analytics",MBA,0,Finance,Intermediate,Digital Marketer
+1123,"Statistics, Machine Learning, SQL, Python",BSc,,IT,Basic,Data Scientist
+1124,"TensorFlow, Deep Learning, NLP, Python",BA,five,Marketing,Advanced,ML Engineer
+1125,"Microservices, Spring Boot, Java, SQL",BA,,HR,Intermediate,Backend Developer
+1126,"SQL, Power BI",BTech,five,IT,Intermediate,Business Analyst
+1127,"CSS, JavaScript",BSc,,HR,Basic,Frontend Developer
+1128,"Deep Learning, TensorFlow, Python",MBA,five,HR,Basic,ML Engineer
+1129,"Selenium, Manual Testing, Test Cases",MBA,,,Basic,QA Engineer
+1130,"NLP, Python",MSc,five,,Basic,ML Engineer
+1131,"Deep Learning, SQL, Machine Learning, Python",,,Marketing,Advanced,Data Scientist
+1132,"HR Analytics, Recruitment, Excel",BTech,,Finance,Basic,HR Analyst
+1133,,MSc,,Marketing,Intermediate,ML Engineer
+1134,"Python, Deep Learning, TensorFlow, NLP",BSc,three,HR,Basic,ML Engineer
+1135,"Recruitment, HR Analytics",BA,three,IT,Intermediate,HR Analyst
+1136,"C++, Data Structures, Algorithms",MBA,five,Finance,Basic,Software Engineer
+1137,"HTML, React",BA,1,HR,Advanced,Frontend Developer
+1138,,MSc,five,,Advanced,Cloud Engineer
+1139,"Statistics, Python, SQL",BSc,,Finance,Basic,Data Scientist
+1140,"Networking, Cloud Security, Linux, AWS",BTech,,IT,Intermediate,Cloud Engineer
+1141,"Data Structures, Algorithms, C++",BTech,five,Marketing,Basic,Software Engineer
+1142,"Python, Deep Learning",BA,three,,Advanced,ML Engineer
+1143,"Cloud Security, Networking",,three,IT,Basic,Cloud Engineer
+1144,"SQL, Microservices, Java, Spring Boot",BA,,HR,Intermediate,Backend Developer
+1145,"NLP, Python",MSc,three,Finance,Intermediate,ML Engineer
+1146,"AWS, Networking, Cloud Security, Linux",BA,five,,Basic,Cloud Engineer
+1147,"Cloud Security, Networking, AWS, Linux",BTech,three,,Basic,Cloud Engineer
+1148,"Test Cases, Selenium",BSc,five,HR,Intermediate,QA Engineer
+1149,"Google Analytics, Content Writing",MBA,three,IT,Basic,Digital Marketer
+1150,"Power BI, Business Analysis, SQL",MBA,three,IT,Advanced,Business Analyst
+1151,"CSS, JavaScript",MSc,,Finance,Intermediate,Frontend Developer
+1152,"Google Analytics, Content Writing",MSc,five,,Advanced,Digital Marketer
+1153,"Algorithms, C++",MBA,five,HR,Advanced,Software Engineer
+1154,"Selenium, Manual Testing, Test Cases",BSc,9,,Advanced,QA Engineer
+1155,"Cloud Security, Linux, Networking, AWS",BSc,five,Finance,Intermediate,Cloud Engineer
+1156,"Excel, Recruitment, HR Analytics",BTech,,Finance,Basic,HR Analyst
+1157,"Microservices, SQL, Spring Boot",BSc,five,Marketing,Intermediate,Backend Developer
+1158,"Excel, HR Analytics, Recruitment",,4,Marketing,Basic,HR Analyst
+1159,"SQL, Excel",BA,9,,Basic,Business Analyst
+1160,"Python, Statistics, Deep Learning, Machine Learning, SQL",MSc,three,IT,Advanced,Data Scientist
+1161,"Business Analysis, SQL, Power BI",,three,IT,Intermediate,Business Analyst
+1162,"SQL, Power BI, Excel, Business Analysis",,five,,Advanced,Business Analyst
+1163,"Power BI, Excel, SQL, Business Analysis",BA,five,IT,Advanced,Business Analyst
+1164,"Machine Learning, SQL, Python",BTech,three,HR,Basic,Data Scientist
+1165,,BSc,three,HR,Advanced,HR Analyst
+1166,"Algorithms, C++",BA,,HR,Advanced,Software Engineer
+1167,"Algorithms, Data Structures",BTech,three,Marketing,Advanced,Software Engineer
+1168,"HR Analytics, Recruitment, Excel",BTech,,IT,Intermediate,HR Analyst
+1169,"Selenium, Manual Testing, Test Cases",MSc,three,IT,Intermediate,QA Engineer
+1170,"Selenium, Test Cases",BSc,,Marketing,Intermediate,QA Engineer
+1171,"Content Writing, SEO",MSc,five,HR,Intermediate,Digital Marketer
+1172,"Recruitment, HR Analytics, Excel",MSc,,IT,Intermediate,HR Analyst
+1173,"Excel, HR Analytics, Recruitment",BA,10,,Intermediate,HR Analyst
+1174,"HTML, JavaScript, React, CSS",BA,five,IT,Advanced,Frontend Developer
+1175,"Statistics, Machine Learning, Python",BTech,,Marketing,Basic,Data Scientist
+1176,"Cloud Security, AWS, Networking",BA,0,IT,Advanced,Cloud Engineer
+1177,"Manual Testing, Test Cases, Selenium",,4,Finance,Basic,QA Engineer
+1178,"Python, TensorFlow, NLP, Deep Learning",BA,4,HR,Basic,ML Engineer
+1179,"Python, SQL, Deep Learning",MBA,five,,Advanced,Data Scientist
+1180,"Statistics, SQL, Python, Deep Learning",MBA,,IT,Basic,Data Scientist
+1181,"Selenium, Test Cases, Manual Testing",,6,HR,Intermediate,QA Engineer
+1182,"Content Writing, SEO",BTech,9,HR,Intermediate,Digital Marketer
+1183,"HR Analytics, Recruitment",BSc,three,IT,Advanced,HR Analyst
+1184,"React, JavaScript",BA,3,HR,Advanced,Frontend Developer
+1185,"C++, Data Structures",MSc,,Finance,Basic,Software Engineer
+1186,"Cloud Security, AWS, Linux, Networking",MSc,,Finance,Intermediate,Cloud Engineer
+1187,"HR Analytics, Excel, Recruitment",BSc,6,Finance,Advanced,HR Analyst
+1188,"SQL, Business Analysis",MBA,1,Finance,Advanced,Business Analyst
+1189,"SEO, Content Writing, Google Analytics",MSc,five,Marketing,Advanced,Digital Marketer
+1190,"Networking, Cloud Security, AWS, Linux",,three,Marketing,Advanced,Cloud Engineer
+1191,"Data Structures, Algorithms, C++",,three,HR,Basic,Software Engineer
+1192,"Linux, AWS, Cloud Security",BTech,1,Finance,Advanced,Cloud Engineer
+1193,"Business Analysis, SQL, Excel, Power BI",BSc,,Marketing,Advanced,Business Analyst
+1194,"Content Writing, SEO",MBA,five,,Advanced,Digital Marketer
+1195,"Deep Learning, TensorFlow, Python",BTech,three,Marketing,Basic,ML Engineer
+1196,"Python, Deep Learning, TensorFlow, NLP",,five,,Advanced,ML Engineer
+1197,"Excel, HR Analytics",BA,three,Finance,Basic,HR Analyst
+1198,"HTML, CSS, React",MBA,three,HR,Advanced,Frontend Developer
+1199,"Recruitment, Excel, HR Analytics",MBA,,HR,Intermediate,HR Analyst
+1200,"NLP, Deep Learning, Python, TensorFlow",MBA,five,,Intermediate,ML Engineer
